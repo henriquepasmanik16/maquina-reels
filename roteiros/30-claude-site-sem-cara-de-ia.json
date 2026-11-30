@@ -1,0 +1,123 @@
+{
+  "id": "30-claude-site-sem-cara-de-ia",
+  "titulo": "unprompted: o Claude tira a cara de IA do seu site",
+  "fonte": "https://github.com/mocasus/unprompted",
+  "capa": {
+    "texto": "O Claude agora faz site",
+    "destaque": "sem cara de IA"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Seu site feito com IA tem cara de IA. Agora o Claude conserta isso sozinho.",
+      "destaque": [
+        "cara",
+        "conserta"
+      ],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "Claude Code",
+        "linhas": [
+          "/plugin install unprompted",
+          "revisando seu site"
+        ],
+        "hora": "agora",
+        "icone": "🎨"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Todo site feito por IA sai igual: degradê roxo, bolha brilhando e três cartõezinhos idênticos.",
+      "destaque": [
+        "igual",
+        "idênticos"
+      ],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Site de IA hoje",
+        "direita": "genérico",
+        "itens": [
+          "Degradê roxo neon",
+          "Bolhas brilhando",
+          "Cartões todos iguais"
+        ],
+        "riscar": false,
+        "icone": "😐"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O unprompted é grátis e entra como plugin no Claude Code. Ele corta esses vícios e dá uma direção de arte de verdade pro seu site.",
+      "destaque": [
+        "grátis",
+        "direção"
+      ],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "Ele cuida de",
+        "direita": "plugin",
+        "selo": "✓ grátis",
+        "linhas": [
+          [
+            "Visual e fontes"
+          ],
+          [
+            "Texto sem exagero"
+          ],
+          [
+            "Celular e contraste"
+          ]
+        ],
+        "icone": "🖌️"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "E vem um verificador que aponta cada vício na linha certa e confere o contraste das cores.",
+      "destaque": [
+        "verificador",
+        "contraste"
+      ],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Verificação",
+        "direita": "ok",
+        "itens": [
+          "Aponta cada vício",
+          "Mostra a linha",
+          "Confere o contraste"
+        ],
+        "riscar": false,
+        "icone": "🔍"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te mando o passo a passo pra deixar seu site com cara de gente.",
+      "destaque": [
+        "AGENTE"
+      ],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "instalação",
+          "escolher o estilo",
+          "rodar a verificação"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
