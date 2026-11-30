@@ -1,0 +1,123 @@
+{
+  "id": "29-claude-site-que-se-mexe",
+  "titulo": "Scrolltide AI Studio: o Claude faz sites que se mexem quando você rola a página",
+  "fonte": "https://github.com/scrolltide/ai-studio-skill",
+  "capa": {
+    "texto": "O Claude agora faz sites",
+    "destaque": "que se mexem"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Claude agora faz sites que ganham vida quando você rola a página.",
+      "destaque": [
+        "vida",
+        "rola"
+      ],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "Claude Code",
+        "linhas": [
+          "site da minha marca",
+          "a câmera anda com o scroll"
+        ],
+        "hora": "agora",
+        "icone": "🎢"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Pede uma landing page pra IA e quase sempre vem igual: blocos empilhados e texto aparecendo.",
+      "destaque": [
+        "igual",
+        "empilhados"
+      ],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Landing de sempre",
+        "direita": "sem graça",
+        "itens": [
+          "Blocos empilhados",
+          "Texto que só aparece",
+          "Cara de modelo"
+        ],
+        "riscar": false,
+        "icone": "😴"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "A skill Scrolltide AI Studio é grátis e parte do código de sites reais. A câmera anda, as camadas se abrem e o caminho se desenha sozinho.",
+      "destaque": [
+        "grátis",
+        "sozinho"
+      ],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "No scroll",
+        "direita": "skill",
+        "selo": "✓ grátis",
+        "linhas": [
+          [
+            "Câmera em movimento"
+          ],
+          [
+            "Camadas em parallax"
+          ],
+          [
+            "Caminho que se desenha"
+          ]
+        ],
+        "icone": "✨"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Depois o Claude confere a página no computador e no celular e corrige o que quebrou.",
+      "destaque": [
+        "celular",
+        "corrige"
+      ],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Antes de entregar",
+        "direita": "ok",
+        "itens": [
+          "Print no desktop",
+          "Print no celular",
+          "Erros corrigidos"
+        ],
+        "riscar": false,
+        "icone": "📱"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te mando o passo a passo pra fazer o seu primeiro site assim.",
+      "destaque": [
+        "AGENTE"
+      ],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "instalação",
+          "o pedido certo",
+          "como conferir"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
