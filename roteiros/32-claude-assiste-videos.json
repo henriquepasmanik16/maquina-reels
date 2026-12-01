@@ -1,0 +1,84 @@
+{
+  "id": "32-claude-assiste-videos",
+  "titulo": "Clipy: o Claude Code assiste qualquer vídeo e responde com o minuto exato",
+  "fonte": "https://github.com/clipy-recorder/clipy",
+  "capa": {
+    "texto": "O Claude agora assiste",
+    "destaque": "qualquer vídeo"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Claude agora assiste vídeo por você e te diz o minuto exato de cada resposta.",
+      "destaque": ["assiste", "minuto"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "Claude Code",
+        "linhas": ["/watch link-do-video", "quais são os passos?"],
+        "hora": "agora",
+        "icone": "🎬"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Tutorial longo, aula gravada, reunião no Loom. Você perde tempo procurando a única parte que importa.",
+      "destaque": ["procurando", "importa"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Vídeo longo",
+        "direita": "sem tempo",
+        "itens": ["Tutorial de uma hora", "Aula gravada", "Reunião no Loom"],
+        "riscar": false,
+        "icone": "⏳"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Clipy é grátis e de código aberto. Você instala o plugin no Claude Code e manda o link do YouTube, do Loom ou um arquivo de vídeo.",
+      "destaque": ["grátis", "plugin"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "Ele assiste",
+        "direita": "plugin",
+        "selo": "✓ grátis",
+        "linhas": [["YouTube"], ["Loom"], ["Arquivo do seu PC"]],
+        "icone": "👀"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Sem conta e sem login. A transcrição roda no seu computador, e cada resposta vem com o momento do vídeo pra você conferir.",
+      "destaque": ["login", "conferir"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Como funciona",
+        "direita": "ok",
+        "itens": ["Sem conta e sem login", "Roda no seu computador", "Resposta com o momento do vídeo"],
+        "riscar": false,
+        "icone": "✅"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te mando os dois comandos pra instalar e o jeito de usar.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": ["instalação", "o comando /watch", "exemplos de pergunta"]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
