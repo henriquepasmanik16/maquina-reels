@@ -1,0 +1,84 @@
+{
+  "id": "31-claude-desenha-seus-icones",
+  "titulo": "generate-icons: o Claude desenha um pacote de ícones com a cara do seu app",
+  "fonte": "https://github.com/sergiobanhos/generate-icons",
+  "capa": {
+    "texto": "O Claude agora desenha",
+    "destaque": "seus próprios ícones"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Claude agora desenha um pacote de ícones inteiro, com a cara do seu app.",
+      "destaque": ["ícones", "cara"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "Claude Code",
+        "linhas": ["/generate-icons", "lendo seu design system"],
+        "hora": "agora",
+        "icone": "✏️"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Todo app usa os mesmos ícones prontos da internet, e nenhum combina com as cores e as fontes do seu projeto.",
+      "destaque": ["mesmos", "combina"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Ícones de hoje",
+        "direita": "genéricos",
+        "itens": ["Iguais aos de todo app", "Cores que não batem", "Estilo misturado"],
+        "riscar": false,
+        "icone": "😐"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O generate-icons é uma skill grátis do Claude Code. Ele lê as cores, as fontes e os ícones que você já usa e monta o estilo certo.",
+      "destaque": ["grátis", "estilo"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "Ele lê do seu projeto",
+        "direita": "skill",
+        "selo": "✓ grátis",
+        "linhas": [["Cores e tema"], ["Fontes"], ["Ícones atuais"]],
+        "icone": "🎨"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Antes de tudo ele te mostra uma amostra dentro da sua tela, no claro e no escuro. Você aprova, e ele desenha o resto à mão, em SVG.",
+      "destaque": ["amostra", "aprova"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Como ele trabalha",
+        "direita": "ok",
+        "itens": ["Amostra na sua tela", "Claro e escuro", "Desenho original em SVG"],
+        "riscar": false,
+        "icone": "🖼️"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te mando o passo a passo pra instalar e gerar seus ícones.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": ["instalação", "o comando", "aprovar a amostra"]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
