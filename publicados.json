@@ -179,5 +179,12 @@
     "id": "28-claude-limpa-seu-codigo",
     "tema": "shrink-anything: o Claude apaga o código morto do seu projeto e só mantém o corte se os testes passarem",
     "media_id": "18149903239597467"
+  },
+  {
+    "data": "2026-12-01",
+    "hora": "15:53",
+    "id": "32-claude-assiste-videos",
+    "tema": "Clipy: o Claude Code assiste qualquer vídeo (YouTube, Loom, arquivo) e responde com o momento exato",
+    "media_id": "18141985687728367"
   }
 ]
