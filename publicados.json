@@ -186,5 +186,12 @@
     "id": "32-claude-assiste-videos",
     "tema": "Clipy: o Claude Code assiste qualquer vídeo (YouTube, Loom, arquivo) e responde com o momento exato",
     "media_id": "18141985687728367"
+  },
+  {
+    "data": "2026-12-02",
+    "hora": "15:52",
+    "id": "34-claude-quadro-de-tarefas",
+    "tema": "Clara: seus agentes do Claude Code pegam tarefas num quadro dentro do repositório e você só aprova",
+    "media_id": "18647504563055607"
   }
 ]
