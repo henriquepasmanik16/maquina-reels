@@ -1,0 +1,84 @@
+{
+  "id": "33-claude-faz-seus-reels",
+  "titulo": "LumReels: o Claude transforma um texto em vídeo vertical, programando cada cena",
+  "fonte": "https://github.com/lumtekvn/lumreels",
+  "capa": {
+    "texto": "O Claude agora transforma texto",
+    "destaque": "em vídeo vertical"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Você escreve um texto, e o Claude devolve um vídeo vertical pronto, com música e narração.",
+      "destaque": ["texto", "vídeo"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "LumReels",
+        "linhas": ["seu texto aqui", "estilo: papel recortado", "criar vídeo"],
+        "hora": "agora",
+        "icone": "🎞️"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Editar vídeo curto toma tempo: procurar imagem, montar cena, sincronizar som. E o modelo pronto deixa tudo com a mesma cara.",
+      "destaque": ["tempo", "mesma cara"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Editar na mão",
+        "direita": "lento",
+        "itens": ["Procurar imagem", "Montar cada cena", "Sincronizar o som"],
+        "riscar": false,
+        "icone": "⏳"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O LumReels é de código aberto. Você escolhe um estilo, cola o texto, e o Claude programa uma cena nova do zero pra esse conteúdo.",
+      "destaque": ["código aberto", "do zero"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "Escolha o estilo",
+        "direita": "MCP",
+        "selo": "✓ aberto",
+        "linhas": [["Papel recortado"], ["Pixel art"], ["3D low-poly"]],
+        "icone": "🎨"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Ele confere os próprios quadros, corrige o que vê e renderiza em nove por dezesseis, com música e efeitos sincronizados.",
+      "destaque": ["confere", "sincronizados"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Como funciona",
+        "direita": "ok",
+        "itens": ["Claude escreve a cena", "Confere a prévia e corrige", "Vídeo vertical com som"],
+        "riscar": false,
+        "icone": "✅"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te mando como instalar e o primeiro vídeo pra testar.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": ["instalação", "como conectar o Claude", "primeiro vídeo"]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
