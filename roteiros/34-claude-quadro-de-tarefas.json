@@ -1,0 +1,124 @@
+{
+  "id": "34-claude-quadro-de-tarefas",
+  "titulo": "Clara: seus agentes do Claude Code pegam tarefas num quadro e você só aprova",
+  "fonte": "https://github.com/sherwinvishesh/clara",
+  "capa": {
+    "texto": "O Claude agora pega tarefa",
+    "destaque": "sozinho no quadro"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "E se o Claude Code pegasse a próxima tarefa do quadro sozinho, fizesse, e só te chamasse pra aprovar?",
+      "destaque": [
+        "sozinho",
+        "aprovar"
+      ],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "Clara",
+        "linhas": [
+          "clara add \"Login por link\"",
+          "clara work",
+          "clara review"
+        ],
+        "hora": "agora",
+        "icone": "📋"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Hoje cada conversa com o agente começa do zero, e você explica o projeto de novo.",
+      "destaque": [
+        "do zero",
+        "de novo"
+      ],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Sem quadro",
+        "direita": "caos",
+        "itens": [
+          "Explicar tudo de novo",
+          "Tarefa duplicada",
+          "Agente mexendo na main"
+        ],
+        "riscar": false,
+        "icone": "🌀"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Clara é de código aberto. O quadro vira uma pasta no seu repositório, e o agente pega a tarefa, trabalha separado e entrega pra revisão.",
+      "destaque": [
+        "código aberto",
+        "revisão"
+      ],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "O quadro",
+        "direita": "MCP",
+        "selo": "✓ aberto",
+        "linhas": [
+          [
+            "Pronta"
+          ],
+          [
+            "Agente fazendo"
+          ],
+          [
+            "Esperando você"
+          ]
+        ],
+        "icone": "🤖"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Os testes precisam passar, só você aprova, e cada entrega vira uma nota que a próxima conversa já lê.",
+      "destaque": [
+        "testes",
+        "só você"
+      ],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Regras do quadro",
+        "direita": "ok",
+        "itens": [
+          "Testes passam",
+          "Você aprova",
+          "Nota salva no projeto"
+        ],
+        "riscar": false,
+        "icone": "✅"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te mando os comandos pra montar o quadro no seu projeto.",
+      "destaque": [
+        "AGENTE"
+      ],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "instalação",
+          "conectar o Claude Code",
+          "primeira tarefa"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
