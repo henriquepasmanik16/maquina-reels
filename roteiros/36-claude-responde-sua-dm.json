@@ -1,0 +1,124 @@
+{
+  "id": "36-claude-responde-sua-dm",
+  "titulo": "FewChat: o Claude monta a automação de comentário para DM do seu Instagram",
+  "fonte": "https://github.com/jasonc00person/fewchat",
+  "capa": {
+    "texto": "O Claude monta seu",
+    "destaque": "robô de DM"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comentou a palavra no seu reel, recebeu sua DM na hora. Quem monta isso é o Claude.",
+      "destaque": [
+        "na hora",
+        "Claude"
+      ],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "FewChat",
+        "linhas": [
+          "git clone fewchat",
+          "claude",
+          "> set this up"
+        ],
+        "hora": "agora",
+        "icone": "📩"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Responder comentário na mão não escala, e ferramenta pronta cobra mais quando a lista cresce.",
+      "destaque": [
+        "na mão",
+        "lista cresce"
+      ],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "DM na mão",
+        "direita": "lento",
+        "itens": [
+          "Comentário sem resposta",
+          "Link mandado um por um",
+          "Preço sobe com a lista"
+        ],
+        "riscar": false,
+        "icone": "⏳"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O FewChat é de código aberto. Você abre o Claude Code na pasta, digita set this up, e ele instala tudo.",
+      "destaque": [
+        "código aberto",
+        "set this up"
+      ],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "Seu, não alugado",
+        "direita": "aberto",
+        "selo": "✓ API oficial",
+        "linhas": [
+          [
+            "Comentário vira DM"
+          ],
+          [
+            "Caixa de entrada"
+          ],
+          [
+            "Fluxos com botões"
+          ]
+        ],
+        "icone": "🤖"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Escolhe o reel, a palavra e a mensagem, e publica. O código é grátis; rodar custa o plano de cinco dólares da Cloudflare.",
+      "destaque": [
+        "publica",
+        "cinco dólares"
+      ],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Primeira automação",
+        "direita": "ok",
+        "itens": [
+          "Escolhe o reel",
+          "Define a palavra",
+          "Publica"
+        ],
+        "riscar": false,
+        "icone": "✅"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": [
+        "AGENTE"
+      ],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "baixar o FewChat",
+          "instalar com o Claude",
+          "criar a automação"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
