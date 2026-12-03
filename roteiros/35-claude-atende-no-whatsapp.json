@@ -1,0 +1,104 @@
+{
+  "id": "35-claude-atende-no-whatsapp",
+  "titulo": "ZapFlow OS: seu WhatsApp vira CRM com o Claude respondendo os clientes",
+  "fonte": "https://github.com/matheusmongarde/zapflow",
+  "capa": {
+    "texto": "O Claude agora atende",
+    "destaque": "no seu WhatsApp"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Seu WhatsApp acabou de virar um CRM, com o Claude respondendo cliente, e é de graça.",
+      "destaque": ["CRM", "de graça"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "ZapFlow OS",
+        "linhas": [
+          "git clone zapflow",
+          "./instalar.sh",
+          "npm start"
+        ],
+        "hora": "agora",
+        "icone": "💬"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Hoje cliente fica no vácuo, conversa se perde no celular e ninguém sabe em que etapa a venda está.",
+      "destaque": ["vácuo", "se perde"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "WhatsApp sem sistema",
+        "direita": "caos",
+        "itens": [
+          "Cliente sem resposta",
+          "Conversa perdida",
+          "Venda sem etapa"
+        ],
+        "riscar": false,
+        "icone": "📵"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O ZapFlow é de código aberto e roda no seu PC. Junta conversa, funil, agenda e Pix, e você liga o Claude com a sua chave.",
+      "destaque": ["código aberto", "Claude"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "Tudo num lugar",
+        "direita": "MIT",
+        "selo": "✓ aberto",
+        "linhas": [
+          ["Conversas"],
+          ["Funil Kanban"],
+          ["Agenda e Pix"]
+        ],
+        "icone": "🤖"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "A IA espera o cliente terminar de digitar, responde tudo de uma vez, e pausa sozinha quando você assume a conversa.",
+      "destaque": ["terminar", "pausa sozinha"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Atendimento",
+        "direita": "ok",
+        "itens": [
+          "Espera o cliente",
+          "Responde de uma vez",
+          "Pausa quando você entra"
+        ],
+        "riscar": false,
+        "icone": "✅"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te mando o passo a passo pra instalar e ligar o Claude.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "instalação",
+          "conectar o WhatsApp",
+          "ligar o Claude"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
