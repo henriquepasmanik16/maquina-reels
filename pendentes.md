@@ -46,3 +46,5 @@
 - BLOQUEIO CONTINUA (2026-12-02 tarde): leituras do Windsor pausadas (plano Free, 2 contas do Instagram). Comentários AGENTE e seguidores não foram lidos; posts 16, 25, 29, 30, 31 e 33 (VERIFICAR) seguem sem confirmação.
 - PUBLICADO (2026-12-03 manhã, 09:24, media 18035045414922028): videos/35-claude-atende-no-whatsapp.mp4 (ZapFlow OS, github.com/matheusmongarde/zapflow) — gerado e publicado na rotina
 - BLOQUEIO CONTINUA (2026-12-03 manhã): leituras do Windsor pausadas (plano Free, 2 contas do Instagram). Comentários AGENTE não foram lidos nem respondidos; posts 16, 25, 29, 30, 31 e 33 (VERIFICAR) seguem sem confirmação.
+- PUBLICADO (2026-12-03 tarde, 15:51, media 18249342865314079): videos/36-claude-responde-sua-dm.mp4 (FewChat, github.com/jasonc00person/fewchat) — gerado e publicado na rotina
+- BLOQUEIO CONTINUA (2026-12-03 tarde): leituras do Windsor pausadas (plano Free, 2 contas do Instagram). Comentários AGENTE e seguidores não foram lidos; posts 16, 25, 29, 30, 31 e 33 (VERIFICAR) seguem sem confirmação.
