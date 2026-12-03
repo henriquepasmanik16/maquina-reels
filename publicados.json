@@ -193,5 +193,12 @@
     "id": "34-claude-quadro-de-tarefas",
     "tema": "Clara: seus agentes do Claude Code pegam tarefas num quadro dentro do repositório e você só aprova",
     "media_id": "18647504563055607"
+  },
+  {
+    "data": "2026-12-03",
+    "hora": "09:24",
+    "id": "35-claude-atende-no-whatsapp",
+    "tema": "ZapFlow OS: seu WhatsApp vira CRM de código aberto com o Claude respondendo os clientes",
+    "media_id": "18035045414922028"
   }
 ]
