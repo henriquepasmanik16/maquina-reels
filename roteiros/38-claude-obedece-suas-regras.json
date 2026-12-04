@@ -1,0 +1,84 @@
+{
+  "id": "38-claude-obedece-suas-regras",
+  "titulo": "Ratchet: o Claude para de ignorar as regras do seu CLAUDE.md",
+  "fonte": "https://github.com/itsthecsguy/ratchet",
+  "capa": {
+    "texto": "O Claude finalmente segue",
+    "destaque": "suas regras"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Você escreve uma regra no CLAUDE.md e o Claude ignora? Agora ele é barrado antes de errar.",
+      "destaque": ["ignora", "barrado"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "CLAUDE.md",
+        "linhas": ["> Nunca use npm, só pnpm", "Claude: npm install", "bloqueado: use pnpm"],
+        "hora": "agora",
+        "icone": "🛑"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Regra escrita em texto é só um pedido. Num dia corrido, o agente esquece e roda o comando proibido.",
+      "destaque": ["só um pedido", "esquece"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Regras em texto",
+        "direita": "frágil",
+        "itens": ["Agente esquece", "Roda o proibido", "Você conserta depois"],
+        "riscar": false,
+        "icone": "😤"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Ratchet é grátis e de código aberto. Ele transforma suas regras em travas de verdade, sem IA no meio e sem chave de API.",
+      "destaque": ["travas de verdade", "sem chave de API"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "Ratchet",
+        "direita": "grátis",
+        "selo": "✓ funciona offline",
+        "linhas": [["Lê seu CLAUDE.md"], ["Cria a trava"], ["Barra antes de rodar"]],
+        "icone": "🔒"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Claude tenta o comando errado, o Ratchet bloqueia, mostra o certo, e o Claude corrige sozinho.",
+      "destaque": ["bloqueia", "corrige sozinho"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Na prática",
+        "direita": "ok",
+        "itens": ["Tenta o errado", "Ratchet bloqueia", "Claude corrige"],
+        "riscar": false,
+        "icone": "✅"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": ["instalar o Ratchet", "escrever sua primeira regra", "ligar no Claude Code"]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
