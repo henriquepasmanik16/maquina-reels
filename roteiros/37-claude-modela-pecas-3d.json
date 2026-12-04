@@ -1,0 +1,84 @@
+{
+  "id": "37-claude-modela-pecas-3d",
+  "titulo": "Forma: o Claude modela peças 3D sem abrir o Blender",
+  "fonte": "https://github.com/wrong-nebula/forma",
+  "capa": {
+    "texto": "O Claude modela sua",
+    "destaque": "peça em 3D"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Você descreve a peça em português e o Claude te entrega ela em 3D, com planta e medidas.",
+      "destaque": ["em 3D", "medidas"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "Forma",
+        "linhas": ["> uma placa com quatro furos", "box | cut(cyl)", "peça.stl pronta"],
+        "hora": "agora",
+        "icone": "🧊"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Até hoje, pra IA modelar em 3D precisava do Blender: programa pesado e script que quebra fácil.",
+      "destaque": ["Blender", "quebra fácil"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "3D com IA hoje",
+        "direita": "difícil",
+        "itens": ["Programa pesado", "Script que quebra", "Sem prévia rápida"],
+        "riscar": false,
+        "icone": "🐢"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Forma é um motor 3D de código aberto feito pra agentes. Você cola um comando no Claude Code e ele instala sozinho.",
+      "destaque": ["código aberto", "instala sozinho"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "Feito pra agentes",
+        "direita": "grátis",
+        "selo": "✓ servidor MCP",
+        "linhas": [["Linguagem simples"], ["Prévia em imagem"], ["Planta com medidas"]],
+        "icone": "🤖"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Claude escreve a peça, vê a prévia de quatro ângulos, desenha a planta e exporta em STL pra impressora 3D.",
+      "destaque": ["quatro ângulos", "impressora 3D"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Primeira peça",
+        "direita": "ok",
+        "itens": ["Descreve a peça", "Confere a prévia", "Exporta o STL"],
+        "riscar": false,
+        "icone": "✅"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": ["instalar o Forma", "ligar no Claude Code", "modelar a primeira peça"]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
