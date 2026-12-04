@@ -50,3 +50,5 @@
 - BLOQUEIO CONTINUA (2026-12-03 tarde): leituras do Windsor pausadas (plano Free, 2 contas do Instagram). Comentários AGENTE e seguidores não foram lidos; posts 16, 25, 29, 30, 31 e 33 (VERIFICAR) seguem sem confirmação.
 - PUBLICADO (2026-12-04 manhã, 09:22, media 17888667900628379): videos/37-claude-modela-pecas-3d.mp4 (Forma, github.com/wrong-nebula/forma) — gerado e publicado na rotina
 - BLOQUEIO CONTINUA (2026-12-04 manhã): leituras do Windsor pausadas (plano Free, 2 contas do Instagram). Comentários AGENTE não foram lidos nem respondidos; posts 16, 25, 29, 30, 31 e 33 (VERIFICAR) seguem sem confirmação.
+- PUBLICADO (2026-12-04 tarde, 15:50, media 18136114780833146): videos/38-claude-obedece-suas-regras.mp4 (Ratchet, github.com/itsthecsguy/ratchet) — gerado e publicado na rotina
+- BLOQUEIO CONTINUA (2026-12-04 tarde): leituras do Windsor pausadas (plano Free, 2 contas do Instagram). Comentários AGENTE e seguidores não foram lidos; posts 16, 25, 29, 30, 31 e 33 (VERIFICAR) seguem sem confirmação.

@@ -214,5 +214,12 @@
     "id": "37-claude-modela-pecas-3d",
     "tema": "Forma: o Claude modela peças 3D sem Blender, com prévia, planta com medidas e STL",
     "media_id": "17888667900628379"
+  },
+  {
+    "data": "2026-12-04",
+    "hora": "15:50",
+    "id": "38-claude-obedece-suas-regras",
+    "tema": "Ratchet: o Claude para de ignorar as regras do CLAUDE.md, que viram travas antes do comando rodar",
+    "media_id": "18136114780833146"
   }
 ]
