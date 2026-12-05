@@ -1,0 +1,84 @@
+{
+  "id": "40-claude-varios-computadores",
+  "titulo": "adf: o Claude abre vários computadores ao mesmo tempo e pesquisa em paralelo",
+  "fonte": "https://github.com/CodeGeek04/agent-desktop-fleet",
+  "capa": {
+    "texto": "O Claude abre",
+    "destaque": "vários computadores"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "E se o Claude pudesse abrir vários computadores ao mesmo tempo e trabalhar em todos eles?",
+      "destaque": ["vários computadores", "ao mesmo tempo"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "Claude Code",
+        "linhas": ["> compara três destinos de viagem", "Abrindo um desktop por cidade...", "Pesquisando em paralelo"],
+        "hora": "agora",
+        "icone": "🖥️"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Hoje o agente usa um navegador só. Uma aba por vez, uma tarefa por vez, e você fica esperando.",
+      "destaque": ["um navegador só", "esperando"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Agente comum",
+        "direita": "lento",
+        "itens": ["Um navegador só", "Uma tarefa por vez", "Você espera tudo acabar"],
+        "riscar": false,
+        "icone": "🐢"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O adf é de código aberto. Ele cria uma frota de desktops leves e isolados no seu próprio computador, e o Claude Code controla cada um.",
+      "destaque": ["código aberto", "frota de desktops"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "adf",
+        "direita": "grátis",
+        "selo": "✓ no seu PC",
+        "linhas": [["Desktops isolados"], ["Controle pelo Claude"], ["Tudo em paralelo"]],
+        "icone": "🚀"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Você assiste tudo ao vivo no navegador, e no login ou no pagamento ele devolve o controle pra você.",
+      "destaque": ["ao vivo", "devolve o controle"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Na prática",
+        "direita": "ok",
+        "itens": ["Divide a tarefa entre desktops", "Você assiste ao vivo", "Login e pagamento ficam com você"],
+        "riscar": false,
+        "icone": "👀"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": ["instalar o adf", "ligar no Claude Code", "rodar a primeira frota"]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
