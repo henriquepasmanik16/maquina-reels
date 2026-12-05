@@ -52,3 +52,5 @@
 - BLOQUEIO CONTINUA (2026-12-04 manhã): leituras do Windsor pausadas (plano Free, 2 contas do Instagram). Comentários AGENTE não foram lidos nem respondidos; posts 16, 25, 29, 30, 31 e 33 (VERIFICAR) seguem sem confirmação.
 - PUBLICADO (2026-12-04 tarde, 15:50, media 18136114780833146): videos/38-claude-obedece-suas-regras.mp4 (Ratchet, github.com/itsthecsguy/ratchet) — gerado e publicado na rotina
 - BLOQUEIO CONTINUA (2026-12-04 tarde): leituras do Windsor pausadas (plano Free, 2 contas do Instagram). Comentários AGENTE e seguidores não foram lidos; posts 16, 25, 29, 30, 31 e 33 (VERIFICAR) seguem sem confirmação.
+- PUBLICADO (2026-12-05 manhã, 09:15, media 18107962496370423): videos/39-claude-limpa-seu-celular.mp4 (Clean Your Phone, github.com/Mingo07-dev/Clean_your_phone) — gerado e publicado na rotina
+- BLOQUEIO CONTINUA (2026-12-05 manhã): leituras do Windsor pausadas (plano Free, 2 contas do Instagram). Comentários AGENTE não foram lidos nem respondidos; posts 16, 25, 29, 30, 31 e 33 (VERIFICAR) seguem sem confirmação.
