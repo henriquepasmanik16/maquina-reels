@@ -1,0 +1,84 @@
+{
+  "id": "39-claude-limpa-seu-celular",
+  "titulo": "Clean Your Phone: o Claude vira o técnico que limpa seu celular Android",
+  "fonte": "https://github.com/Mingo07-dev/Clean_your_phone",
+  "capa": {
+    "texto": "O Claude limpa",
+    "destaque": "seu celular"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Seu celular veio cheio de app que você nunca pediu? Agora o Claude limpa ele pra você.",
+      "destaque": ["nunca pediu", "limpa"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "Claude Code",
+        "linhas": ["> limpa o celular da minha mãe", "Escaneando todos os apps...", "Tabela pronta pra você aprovar"],
+        "hora": "agora",
+        "icone": "📱"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Os limpadores comuns jogam uma lista de nomes estranhos na sua cara. Um clique errado e o celular para de receber SMS.",
+      "destaque": ["nomes estranhos", "clique errado"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Limpar na mão",
+        "direita": "arriscado",
+        "itens": ["Nomes que ninguém entende", "Remove o app errado", "SMS para de chegar"],
+        "riscar": false,
+        "icone": "😵"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Clean Your Phone é uma skill grátis do Claude Code. Ele pergunta como você usa o celular e explica cada app em palavras simples.",
+      "destaque": ["skill grátis", "palavras simples"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "Clean Your Phone",
+        "direita": "grátis",
+        "selo": "✓ sem root",
+        "linhas": [["Pergunta antes"], ["Explica cada app"], ["Você aprova"]],
+        "icone": "🧹"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Nada sai sem o seu sim, toda mudança fica registrada, e um comando desfaz tudo se algo quebrar.",
+      "destaque": ["seu sim", "desfaz tudo"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Na prática",
+        "direita": "ok",
+        "itens": ["Pede backup antes", "Remove só o aprovado", "Restaura com um comando"],
+        "riscar": false,
+        "icone": "↩️"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": ["instalar a skill", "ligar a depuração USB", "fazer a primeira limpeza"]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
