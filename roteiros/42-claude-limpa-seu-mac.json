@@ -1,0 +1,84 @@
+{
+  "id": "42-claude-limpa-seu-mac",
+  "titulo": "walle: limpa a bagunça que o Claude Code deixa no seu Mac",
+  "fonte": "https://github.com/sidharthrajaram/walle",
+  "capa": {
+    "texto": "O Claude Code enche",
+    "destaque": "seu disco"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Se você usa o Claude Code todo dia, ele está enchendo o disco do seu Mac sem você perceber.",
+      "destaque": ["Claude Code", "disco"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "Terminal",
+        "linhas": ["> walle", "Procurando o que os agentes deixaram...", "Tem coisa pra limpar"],
+        "hora": "agora",
+        "icone": "💾"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Enquanto trabalha, o agente deixa cópia de pasta, clone esquecido e worktree velha. Você só descobre quando o disco lota.",
+      "destaque": ["cópia de pasta", "disco lota"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "O que fica pra trás",
+        "direita": "lixo",
+        "itens": ["Snapshots de pastas", "Clones em /tmp", "Worktrees antigas"],
+        "riscar": false,
+        "icone": "🗑️"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O walle é grátis e de código aberto. Ele fica na barra do Mac, usa o seu próprio Claude Code pra analisar e lembra o que você quer manter.",
+      "destaque": ["grátis", "lembra"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "walle",
+        "direita": "grátis",
+        "selo": "✓ roda local",
+        "linhas": [["Fica na barra do Mac"], ["Usa o seu Claude Code"], ["Guarda suas regras"]],
+        "icone": "🤖"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Ele mostra um item por vez, explica por que é seguro apagar, e nunca mexe no que está em uso ou ainda não subiu pro git.",
+      "destaque": ["um item por vez", "seguro"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Antes de apagar",
+        "direita": "ok",
+        "itens": ["Explica cada item", "Pula o que está em uso", "Protege o que não subiu"],
+        "riscar": false,
+        "icone": "🧹"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": ["instalar o walle", "rodar a revisão", "dizer o que manter"]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
