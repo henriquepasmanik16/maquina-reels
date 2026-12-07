@@ -235,5 +235,12 @@
     "id": "41-claude-retrospectiva",
     "tema": "Claude Wrapped: sua retrospectiva do ano com o Claude em stories, com card pronto pra postar e sem mostrar seus prompts",
     "media_id": "18429771799157972"
+  },
+  {
+    "data": "2026-12-07",
+    "hora": "15:58",
+    "id": "42-claude-limpa-seu-mac",
+    "tema": "walle: limpa a bagunça que o Claude Code e o Codex deixam no Mac (snapshots, clones, worktrees), usando seu próprio Claude e só apagando o que é seguro",
+    "media_id": "17929831848206000"
   }
 ]

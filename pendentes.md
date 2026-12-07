@@ -58,3 +58,5 @@
 - BLOQUEIO CONTINUA (2026-12-05 tarde): leituras do Windsor pausadas (plano Free, 2 contas do Instagram). Comentários AGENTE e seguidores não foram lidos; posts 16, 25, 29, 30, 31, 33 e 40 (VERIFICAR) seguem sem confirmação.
 - PUBLICADO (2026-12-07 manhã, 09:22, media 18429771799157972): videos/41-claude-retrospectiva.mp4 (Claude Wrapped, github.com/nateherkai/claude-wrapped) — gerado e publicado na rotina
 - BLOQUEIO CONTINUA (2026-12-07 manhã): leituras do Windsor pausadas (plano Free, 2 contas do Instagram). Comentários AGENTE não foram lidos nem respondidos; posts 16, 25, 29, 30, 31, 33 e 40 (VERIFICAR) seguem sem confirmação.
+- PUBLICADO (2026-12-07 tarde, 15:58, media 17929831848206000): videos/42-claude-limpa-seu-mac.mp4 (walle, github.com/sidharthrajaram/walle) — gerado e publicado na rotina
+- BLOQUEIO CONTINUA (2026-12-07 tarde): leituras do Windsor pausadas (plano Free, 2 contas do Instagram). Comentários AGENTE não foram lidos nem respondidos e seguidores.csv não foi atualizado; posts 16, 25, 29, 30, 31, 33 e 40 (VERIFICAR) seguem sem confirmação.
