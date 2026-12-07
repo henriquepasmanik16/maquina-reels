@@ -1,0 +1,84 @@
+{
+  "id": "41-claude-retrospectiva",
+  "titulo": "Claude Wrapped: sua retrospectiva do ano com o Claude, no estilo Wrapped",
+  "fonte": "https://github.com/nateherkai/claude-wrapped",
+  "capa": {
+    "texto": "Seu ano com o",
+    "destaque": "Claude em stories"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Sabe a retrospectiva do ano que todo app de música faz? Agora dá pra ter a sua com o Claude.",
+      "destaque": ["retrospectiva", "Claude"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "Claude Code",
+        "linhas": ["> /claude-wrapped", "Lendo seu histórico...", "Sua retrospectiva está pronta"],
+        "hora": "agora",
+        "icone": "🎁"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Você passou o ano inteiro pedindo coisa pro Claude, e não faz ideia de como usou ele de verdade.",
+      "destaque": ["ano inteiro", "não faz ideia"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Seu ano com IA",
+        "direita": "sem resumo",
+        "itens": ["Quantas horas?", "Qual modelo mais usou?", "Que skills mais rodou?"],
+        "riscar": false,
+        "icone": "🤔"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Claude Wrapped é uma skill grátis pro Claude Code. Um comando e ele transforma o histórico do seu computador numa sequência de stories.",
+      "destaque": ["skill grátis", "stories"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "Claude Wrapped",
+        "direita": "grátis",
+        "selo": "✓ roda no seu PC",
+        "linhas": [["Suas horas"], ["Seu modelo favorito"], ["Sua personalidade"]],
+        "icone": "🎧"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Tem trilha sonora, seu dia mais intenso, e no fim um card vertical pronto pra postar, sem seus prompts e sem nome de projeto.",
+      "destaque": ["trilha sonora", "pronto pra postar"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Na prática",
+        "direita": "ok",
+        "itens": ["Nada é enviado pra fora", "Card em quatro cores", "Esconde seus prompts"],
+        "riscar": false,
+        "icone": "📲"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": ["instalar a skill", "rodar o comando", "salvar seu card"]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
