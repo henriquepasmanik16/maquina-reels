@@ -1,0 +1,84 @@
+{
+  "id": "44-claude-acha-trafego-escondido",
+  "titulo": "dark-social-attribution: o Claude descobre quais posts trouxeram as visitas que o UTM não vê",
+  "fonte": "https://github.com/sarwarner/dark-social-attribution",
+  "capa": {
+    "texto": "O Claude acha suas",
+    "destaque": "visitas escondidas"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Seu post viralizou, o site encheu, e a ferramenta diz que a visita veio do nada.",
+      "destaque": ["viralizou", "do nada"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "Relatório de tráfego",
+        "linhas": ["Origem: direto", "Origem: direto", "De onde veio isso?"],
+        "hora": "agora",
+        "icone": "🕵️"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Quando o link passa por WhatsApp, Discord ou newsletter, o rastreio se perde. Você não sabe qual post funcionou.",
+      "destaque": ["rastreio se perde", "qual post"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Onde o UTM some",
+        "direita": "sem origem",
+        "itens": ["Link no WhatsApp", "Grupo no Discord", "Newsletter e podcast"],
+        "riscar": false,
+        "icone": "🔗"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Tem uma skill aberta no GitHub pro Claude Code que cruza o horário dos seus posts com os picos de visita do site.",
+      "destaque": ["skill", "picos de visita"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "dark-social-attribution",
+        "direita": "skill",
+        "selo": "✓ Claude Code",
+        "linhas": [["Lê seus posts"], ["Lê o tráfego do site"], ["Acha os picos"]],
+        "icone": "📈"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Você pergunta quanto das visitas diretas veio dos seus posts, e ele responde com uma estimativa e o grau de confiança, sem fingir certeza.",
+      "destaque": ["estimativa", "grau de confiança"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "O relatório",
+        "direita": "ok",
+        "itens": ["Post ligado ao pico", "Tempo até a visita", "Grau de confiança"],
+        "riscar": false,
+        "icone": "🎯"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": ["exportar posts e visitas", "abrir no Claude Code", "fazer a pergunta"]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
