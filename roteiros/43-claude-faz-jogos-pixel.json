@@ -1,0 +1,84 @@
+{
+  "id": "43-claude-faz-jogos-pixel",
+  "titulo": "pixelcore: o Claude faz jogos e animações em pixel art com luz de verdade",
+  "fonte": "https://github.com/xikhar/pixelcore",
+  "capa": {
+    "texto": "O Claude agora faz",
+    "destaque": "jogos em pixel art"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Agora o Claude faz jogo em pixel art a partir de uma frase. Com luz, sombra e personagem que você controla.",
+      "destaque": ["jogo em pixel art", "uma frase"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "Claude Code",
+        "linhas": ["> um jogo de plataforma num acampamento ao meio-dia", "Montando cenário, luz e personagem...", "Pronto: um arquivo HTML pra jogar"],
+        "hora": "agora",
+        "icone": "🎮"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Quando você pede pixel art pra IA, vem uma imagem chapada, sem profundidade, e nada se mexe.",
+      "destaque": ["chapada", "nada se mexe"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Pixel art comum de IA",
+        "direita": "fraco",
+        "itens": ["Imagem sem profundidade", "Luz pintada à mão", "Nada se mexe"],
+        "riscar": true,
+        "icone": "🖼️"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O pixelcore é uma skill grátis e de código aberto. Ele traz um motor que calcula a luz de verdade, com camadas, sombra e reflexo.",
+      "destaque": ["grátis", "luz de verdade"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "pixelcore",
+        "direita": "grátis",
+        "selo": "✓ código aberto",
+        "linhas": [["Camadas com profundidade"], ["Luz e sombra calculadas"], ["Sem instalar pacotes"]],
+        "icone": "💡"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Você manda uma frase, uma foto ou um rascunho. Ele entrega jogo, animação em loop, pôster ou personagem andando.",
+      "destaque": ["foto", "personagem andando"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "O que ele entrega",
+        "direita": "ok",
+        "itens": ["Jogo pra jogar no navegador", "Animação em loop", "Personagem em vários ângulos"],
+        "riscar": false,
+        "icone": "👾"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": ["instalar o pixelcore", "pedir o primeiro jogo", "transformar uma foto"]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
