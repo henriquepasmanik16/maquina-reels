@@ -242,5 +242,12 @@
     "id": "42-claude-limpa-seu-mac",
     "tema": "walle: limpa a bagunça que o Claude Code e o Codex deixam no Mac (snapshots, clones, worktrees), usando seu próprio Claude e só apagando o que é seguro",
     "media_id": "17929831848206000"
+  },
+  {
+    "data": "2026-12-08",
+    "hora": "15:56",
+    "id": "44-claude-acha-trafego-escondido",
+    "tema": "dark-social-attribution: o Claude Code cruza o horário dos seus posts com os picos de visita do site e estima quais posts trouxeram o tráfego que o UTM não vê",
+    "media_id": "18116696450151267"
   }
 ]
