@@ -64,3 +64,5 @@
 - BLOQUEIO CONTINUA (2026-12-08 manhã): leituras do Windsor pausadas (plano Free, 2 contas do Instagram). Comentários AGENTE não foram lidos nem respondidos; posts 16, 25, 29, 30, 31, 33, 40 e 43 (VERIFICAR) seguem sem confirmação.
 - PUBLICADO (2026-12-08 tarde, 15:56, media 18116696450151267): videos/44-claude-acha-trafego-escondido.mp4 (dark-social-attribution, github.com/sarwarner/dark-social-attribution) — gerado e publicado na rotina
 - BLOQUEIO CONTINUA (2026-12-08 tarde): leituras do Windsor pausadas (plano Free, 2 contas do Instagram). Comentários AGENTE não foram lidos nem respondidos e seguidores.csv não foi atualizado; posts 16, 25, 29, 30, 31, 33, 40 e 43 (VERIFICAR) seguem sem confirmação.
+- PUBLICADO (2026-12-09 manhã, 09:24, media 18134885386796342): videos/45-claude-foto-vira-cena.mp4 (Three.js Cinematic Skill, github.com/michaelheina/threejs-cinematic-skill-for-agents) — gerado e publicado na rotina
+- BLOQUEIO CONTINUA (2026-12-09 manhã): leituras do Windsor pausadas (plano Free, 2 contas do Instagram). Comentários AGENTE não foram lidos nem respondidos; posts 16, 25, 29, 30, 31, 33, 40 e 43 (VERIFICAR) seguem sem confirmação.
