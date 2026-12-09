@@ -1,0 +1,124 @@
+{
+  "id": "45-claude-foto-vira-cena",
+  "titulo": "Three.js Cinematic Skill: você manda uma foto e o Claude devolve uma cena 3D com cara de cinema",
+  "fonte": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
+  "capa": {
+    "texto": "Sua foto vira",
+    "destaque": "cena de cinema"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Você manda uma foto pro Claude, e ele devolve uma cena 3D com cara de cinema.",
+      "destaque": [
+        "uma foto",
+        "cara de cinema"
+      ],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "Pedido ao Claude",
+        "linhas": [
+          "Anexo: paisagem.jpg",
+          "Transforma em cena de cinema",
+          "Pôr do sol, câmera lenta"
+        ],
+        "hora": "agora",
+        "icone": "🎬"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Cena 3D feita por IA costuma ficar com cara de videogame: luz chapada e tudo de plástico.",
+      "destaque": [
+        "cara de videogame",
+        "plástico"
+      ],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Cena 3D comum",
+        "direita": "sem vida",
+        "itens": [
+          "Luz chapada",
+          "Céu de papel",
+          "Material de plástico"
+        ],
+        "riscar": false,
+        "icone": "🎮"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Tem uma skill aberta no GitHub que ensina o Claude Code a montar a cena como um diretor de fotografia.",
+      "destaque": [
+        "skill aberta",
+        "diretor de fotografia"
+      ],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "threejs-cinematic-scenes",
+        "direita": "skill",
+        "selo": "✓ Claude Code",
+        "linhas": [
+          [
+            "Lê a sua foto"
+          ],
+          [
+            "Monta céu, luz e terreno"
+          ],
+          [
+            "Aplica o visual de lente"
+          ]
+        ],
+        "icone": "🎥"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Vem com nuvens, raios de sol e granulado de filme, e o Claude compara cada quadro com a sua foto. Dá até pra pedir um trailer.",
+      "destaque": [
+        "raios de sol",
+        "trailer"
+      ],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "O que vem na cena",
+        "direita": "ok",
+        "itens": [
+          "Nuvens e raios de sol",
+          "Granulado de filme",
+          "Trailer no ritmo da música"
+        ],
+        "riscar": false,
+        "icone": "🌅"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": [
+        "AGENTE"
+      ],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "instalar a skill",
+          "anexar sua foto",
+          "fazer o pedido"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
