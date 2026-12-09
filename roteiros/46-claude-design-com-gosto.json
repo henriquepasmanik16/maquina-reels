@@ -1,0 +1,84 @@
+{
+  "id": "46-claude-design-com-gosto",
+  "titulo": "DesignTaste: o Claude Code para de fazer site com cara de IA e desenha a partir de sites reais",
+  "fonte": "https://github.com/ethanplusai/designtaste",
+  "capa": {
+    "texto": "Seu site sem",
+    "destaque": "cara de IA"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Se o site que o Claude te entrega parece com todos os outros, é porque ele desenha de memória.",
+      "destaque": ["todos os outros", "de memória"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "Pedido ao Claude",
+        "linhas": ["Faz a home do meu produto", "Deixa moderno e limpo", "Resultado: igual a todos"],
+        "hora": "agora",
+        "icone": "🎨"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Mesma fonte, mesmo degradê roxo, mesmo título centralizado. E pedir moderno não muda nada.",
+      "destaque": ["degradê roxo", "não muda nada"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Site com cara de IA",
+        "direita": "genérico",
+        "itens": ["Mesma fonte de sempre", "Degradê roxo", "Título centralizado"],
+        "riscar": false,
+        "icone": "🟣"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O DesignTaste é uma skill aberta que faz o Claude Code trabalhar como designer: primeiro ele busca inspiração em sites reais.",
+      "destaque": ["DesignTaste", "sites reais"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "design-taste",
+        "direita": "skill",
+        "selo": "✓ Claude Code",
+        "linhas": [["Busca sites do seu tipo"], ["Te mostra o moodboard"], ["Lê fontes, cores e espaços"]],
+        "icone": "🔎"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Ele mede o resultado contra a referência, depois adapta pro seu produto e deixa as regras da marca num arquivo. Sem copiar logo nem texto.",
+      "destaque": ["regras da marca", "Sem copiar"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "O que você recebe",
+        "direita": "ok",
+        "itens": ["Página no estilo da referência", "Adaptada ao seu produto", "Arquivo BRAND.md"],
+        "riscar": false,
+        "icone": "✨"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": ["instalar a skill", "escolher a referência", "pedir o redesign"]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
