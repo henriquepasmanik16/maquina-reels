@@ -263,5 +263,12 @@
     "id": "47-claude-audita-seu-seo",
     "tema": "SEO Skills: o Claude lê os relatórios exportados do Search Console e mostra quando a queda de tráfego começou, quais páginas perderam cliques e o que checar primeiro",
     "media_id": "18037171490890612"
+  },
+  {
+    "data": "2026-12-10",
+    "hora": "15:54",
+    "id": "48-claude-grupo-de-agentes",
+    "tema": "AIGIT: Claude Code, Codex e outros agentes de IA num chat em grupo local, chamados com @, passando tarefa um pro outro",
+    "media_id": "18124206728056257"
   }
 ]
