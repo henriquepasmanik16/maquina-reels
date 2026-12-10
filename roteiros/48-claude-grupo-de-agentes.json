@@ -1,0 +1,127 @@
+{
+  "id": "48-claude-grupo-de-agentes",
+  "titulo": "AIGIT: o Claude Code, o Codex e seus outros agentes conversando no mesmo grupo, no seu computador",
+  "fonte": "https://github.com/beyondworks/aigit",
+  "capa": {
+    "texto": "Seus agentes de IA no",
+    "destaque": "mesmo grupo"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Imagina o Claude Code e o Codex conversando no mesmo grupo, passando tarefa um pro outro.",
+      "destaque": [
+        "mesmo grupo",
+        "passando tarefa"
+      ],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "Sala: projeto",
+        "linhas": [
+          "@Claude revisa o login",
+          "@Codex escreve os testes",
+          "@all me avisem quando acabar"
+        ],
+        "hora": "agora",
+        "icone": "💬"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Hoje cada agente vive num terminal diferente. Um não escuta o outro, e você vira o carteiro copiando e colando.",
+      "destaque": [
+        "não escuta",
+        "carteiro"
+      ],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Agentes separados",
+        "direita": "isolados",
+        "itens": [
+          "Um terminal pra cada",
+          "Ninguém lê ninguém",
+          "Você copia e cola tudo"
+        ],
+        "riscar": false,
+        "icone": "😩"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O AIGIT é um chat em grupo de código aberto pros seus agentes. Você abre uma sala e chama quem deve responder com arroba.",
+      "destaque": [
+        "AIGIT",
+        "arroba"
+      ],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "aigit",
+        "direita": "na sala",
+        "selo": "✓ Claude",
+        "linhas": [
+          [
+            "Claude Code"
+          ],
+          [
+            "Codex"
+          ],
+          [
+            "Gemini CLI"
+          ],
+          [
+            "Cursor"
+          ]
+        ],
+        "icone": "🤝"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Eles leem um ao outro e entregam o trabalho na sala. E roda só no seu computador, com as chaves guardadas com você.",
+      "destaque": [
+        "leem um ao outro",
+        "seu computador"
+      ],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "O que muda",
+        "direita": "ok",
+        "itens": [
+          "Agentes se chamam com arroba",
+          "Tudo numa janela só",
+          "Roda local, chaves com você"
+        ],
+        "riscar": false,
+        "icone": "✅"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": [
+        "AGENTE"
+      ],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "instalar o plugin",
+          "conectar os agentes",
+          "abrir a primeira sala"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
