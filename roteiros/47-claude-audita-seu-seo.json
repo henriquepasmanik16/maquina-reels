@@ -1,0 +1,84 @@
+{
+  "id": "47-claude-audita-seu-seo",
+  "titulo": "SEO Skills: o Claude lê os relatórios do Search Console e te diz por que seu site perdeu cliques no Google",
+  "fonte": "https://github.com/Ryze-AI-Adgent/seo-skills",
+  "capa": {
+    "texto": "Seu site sumiu do",
+    "destaque": "Google?"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Seu site parou de aparecer no Google e você não faz ideia do porquê? O Claude descobre pra você.",
+      "destaque": ["Google", "descobre"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "Pergunta ao Claude",
+        "linhas": ["Por que meu tráfego caiu?", "Quais páginas perderam cliques?", "O que eu arrumo primeiro?"],
+        "hora": "agora",
+        "icone": "📉"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Search Console tem a resposta, mas é tabela demais. Página não indexada, clique caindo, e você sem saber por onde começar.",
+      "destaque": ["tabela demais", "por onde começar"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Search Console sozinho",
+        "direita": "confuso",
+        "itens": ["Páginas fora do índice", "Cliques caindo", "Nenhuma prioridade"],
+        "riscar": false,
+        "icone": "😵"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O SEO Skills é um pacote aberto de skills pro Claude. Você exporta os relatórios do Search Console e ele faz a auditoria.",
+      "destaque": ["SEO Skills", "auditoria"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "seo-skills",
+        "direita": "skills",
+        "selo": "✓ Claude",
+        "linhas": [["Auditoria de SEO"], ["Queda de tráfego"], ["Páginas não indexadas"], ["Pesquisa de palavras"]],
+        "icone": "🔎"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Ele mostra quando a queda começou, quais páginas perderam cliques e o que checar primeiro. Funciona no Claude Code e no Claude Desktop.",
+      "destaque": ["quando a queda começou", "o que checar primeiro"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "O que você recebe",
+        "direita": "ok",
+        "itens": ["Data em que a queda começou", "Páginas que perderam cliques", "O que checar primeiro"],
+        "riscar": false,
+        "icone": "✅"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": ["instalar as skills", "exportar o relatório", "pedir a auditoria"]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
