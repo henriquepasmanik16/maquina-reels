@@ -256,5 +256,12 @@
     "id": "45-claude-foto-vira-cena",
     "tema": "Three.js Cinematic Skill: você manda uma foto e o Claude Code devolve uma cena 3D com cara de cinema, com nuvens, raios de sol e até trailer",
     "media_id": "18134885386796342"
+  },
+  {
+    "data": "2026-12-10",
+    "hora": "09:19",
+    "id": "47-claude-audita-seu-seo",
+    "tema": "SEO Skills: o Claude lê os relatórios exportados do Search Console e mostra quando a queda de tráfego começou, quais páginas perderam cliques e o que checar primeiro",
+    "media_id": "18037171490890612"
   }
 ]
