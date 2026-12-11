@@ -270,5 +270,13 @@
     "id": "48-claude-grupo-de-agentes",
     "tema": "AIGIT: Claude Code, Codex e outros agentes de IA num chat em grupo local, chamados com @, passando tarefa um pro outro",
     "media_id": "18124206728056257"
+  },
+  {
+    "data": "2026-12-11",
+    "hora": "09:16",
+    "id": "49-claude-mapa-do-codigo",
+    "tema": "Atlas: o Claude Code desenha o mapa do seu projeto em caixas que abrem com um clique e acende as caixas que ele mudou a cada pedido",
+    "media_id": null,
+    "nota": "create_video_post deu timeout (60s), mas o histórico de ações do Windsor mostra succeeded=true às 12:16:50 UTC; media_id não retornado"
   }
 ]
