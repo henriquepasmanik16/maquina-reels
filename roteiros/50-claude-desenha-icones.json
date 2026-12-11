@@ -1,0 +1,96 @@
+{
+  "id": "50-claude-desenha-icones",
+  "titulo": "Icon Design: o Claude desenha ícones que combinam com os do seu app e confere no claro e no escuro",
+  "fonte": "https://github.com/Jaksenc/icon-design",
+  "capa": {
+    "texto": "O Claude desenha os",
+    "destaque": "ícones do seu app"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Claude Code agora desenha os ícones do seu app, no mesmo estilo dos que você já usa.",
+      "destaque": ["ícones", "mesmo estilo"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "icon-design",
+        "linhas": [
+          "Crie um ícone de 'exportar'",
+          "  no estilo dos meus ícones",
+          "  > icone.svg pronto"
+        ],
+        "hora": "agora",
+        "icone": "🎨"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Ícone que a IA faz costuma destoar. Traço mais grosso, desenho torto, e no modo escuro ele simplesmente some.",
+      "destaque": ["destoar", "modo escuro"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Ícone feito às pressas",
+        "direita": "destoa",
+        "itens": [
+          "Traço diferente dos outros",
+          "Fora do centro no botão",
+          "Some no fundo escuro"
+        ],
+        "riscar": false,
+        "icone": "😬"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Icon Design é uma skill de código aberto. Antes de desenhar, o Claude olha os ícones que o seu app já tem e copia o padrão.",
+      "destaque": ["Icon Design", "código aberto"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "icon-design",
+        "direita": "combina com",
+        "selo": "✓ Claude",
+        "linhas": [["Lucide"], ["Heroicons"], ["Material Symbols"], ["Seus próprios SVGs"]],
+        "icone": "🧩"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "E antes de te entregar, ele confere cada ícone ao lado do texto, no fundo claro e no escuro. Também audita a sua pasta de ícones atrás de erro.",
+      "destaque": ["claro e no escuro", "audita"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Antes de entregar",
+        "direita": "ok",
+        "itens": [
+          "Confere no fundo claro",
+          "Confere no fundo escuro",
+          "Acha ícone fora do padrão"
+        ],
+        "riscar": false,
+        "icone": "✨"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": ["instalar a skill", "pedir o ícone", "conferir no escuro"]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
