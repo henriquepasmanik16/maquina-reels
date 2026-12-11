@@ -1,0 +1,96 @@
+{
+  "id": "49-claude-mapa-do-codigo",
+  "titulo": "Atlas: o Claude Code desenha o mapa do seu projeto em caixas e mostra o que ele mudou",
+  "fonte": "https://github.com/papapitufo/atlas",
+  "capa": {
+    "texto": "O Claude desenha o",
+    "destaque": "mapa do código"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Claude Code agora desenha o mapa inteiro do seu projeto, em caixas que você abre com um clique.",
+      "destaque": ["mapa inteiro", "caixas"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "/atlas",
+        "linhas": [
+          "App",
+          "  Frontend  |  Backend  |  Banco",
+          "    grupos  >  arquivos"
+        ],
+        "hora": "agora",
+        "icone": "🗺️"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Abrir um projeto que você não conhece é se perder em pasta. E depois que o agente mexe, você nem sabe onde ele tocou.",
+      "destaque": ["se perder", "onde ele tocou"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Projeto desconhecido",
+        "direita": "perdido",
+        "itens": [
+          "Pasta dentro de pasta",
+          "Não sabe o que liga no quê",
+          "Não vê o que o agente mudou"
+        ],
+        "riscar": false,
+        "icone": "😵"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Atlas é um plugin de código aberto. Você digita barra atlas e o Claude agrupa o código pelo que ele faz, numa página só.",
+      "destaque": ["Atlas", "barra atlas"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "atlas",
+        "direita": "no mapa",
+        "selo": "✓ Claude",
+        "linhas": [["Frontend"], ["Backend"], ["Tabelas do banco"], ["Serviços de fora"]],
+        "icone": "📦"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Cada pedido seu vira uma marca na linha do tempo. Você clica e as caixas que o Claude mudou acendem.",
+      "destaque": ["linha do tempo", "acendem"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "O que muda",
+        "direita": "ok",
+        "itens": [
+          "Abre caixa por caixa",
+          "Vê as mudanças de cada pedido",
+          "Pergunta ao Claude sobre a caixa"
+        ],
+        "riscar": false,
+        "icone": "✨"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": ["instalar o plugin", "rodar o /atlas", "ver o que mudou"]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
