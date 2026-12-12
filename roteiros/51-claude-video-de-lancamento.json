@@ -1,0 +1,127 @@
+{
+  "id": "51-claude-video-de-lancamento",
+  "titulo": "Explainer Video: o Claude Code transforma o seu projeto num vídeo de lançamento em 3D, renderizado no seu computador",
+  "fonte": "https://github.com/kaomei/explainer-video",
+  "capa": {
+    "texto": "Seu projeto vira",
+    "destaque": "vídeo de lançamento"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Claude Code agora transforma o seu projeto num vídeo de lançamento em 3D, de graça.",
+      "destaque": [
+        "vídeo de lançamento",
+        "de graça"
+      ],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "explainer-video",
+        "linhas": [
+          "Faça o vídeo de lançamento",
+          "  do meu repositório",
+          "  > lancamento.mp4 pronto"
+        ],
+        "hora": "agora",
+        "icone": "🎬"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Você termina o projeto e trava no vídeo. Editar demora, e IA de vídeo cobra por tentativa.",
+      "destaque": [
+        "trava no vídeo",
+        "cobra"
+      ],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Divulgar o projeto",
+        "direita": "travado",
+        "itens": [
+          "Horas no editor de vídeo",
+          "IA de vídeo cobrando por tentativa",
+          "Projeto pronto e ninguém vê"
+        ],
+        "riscar": false,
+        "icone": "😩"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Explainer Video é uma skill de código aberto. O vídeo é escrito em código e renderizado no seu computador.",
+      "destaque": [
+        "Explainer Video",
+        "código aberto"
+      ],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "explainer-video",
+        "direita": "funciona com",
+        "selo": "✓ grátis",
+        "linhas": [
+          [
+            "Claude Code"
+          ],
+          [
+            "Codex"
+          ],
+          [
+            "Cursor"
+          ],
+          [
+            "Antigravity"
+          ]
+        ],
+        "icone": "🧊"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Você passa o repositório e ele monta o filme, com narração e legenda, na horizontal ou na vertical.",
+      "destaque": [
+        "narração",
+        "vertical"
+      ],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "No vídeo que ele entrega",
+        "direita": "ok",
+        "itens": [
+          "Cena 3D do seu projeto",
+          "Narração e legenda",
+          "Formato horizontal e vertical"
+        ],
+        "riscar": false,
+        "icone": "✨"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": [
+        "AGENTE"
+      ],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "instalar a skill",
+          "passar o repositório",
+          "baixar o vídeo"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
