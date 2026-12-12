@@ -1,0 +1,84 @@
+{
+  "id": "52-claude-enxuga-seu-codigo",
+  "titulo": "nanolize: o Claude Code reescreve um repositório inteiro numa versão nano, mantendo os comportamentos que você escolher",
+  "fonte": "https://github.com/NVlabs/nanolize",
+  "capa": {
+    "texto": "Seu código inchado vira",
+    "destaque": "versão nano"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Claude Code agora reescreve o seu projeto inteiro numa versão nano, de graça.",
+      "destaque": ["versão nano", "de graça"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "nanolize",
+        "linhas": ["/nanolize:nanolize meu-projeto", "  reescrevendo do zero...", "  > versão nano pronta"],
+        "hora": "agora",
+        "icone": "🪶"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Com agente escrevendo código todo dia, o projeto incha. E cada vez que ele lê esse código, você paga em tokens.",
+      "destaque": ["incha", "tokens"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Projeto inchado",
+        "direita": "pesado",
+        "itens": ["Código que ninguém mais lê", "Agente gastando tokens à toa", "Cada mudança fica mais lenta"],
+        "riscar": false,
+        "icone": "🐘"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O nanolize é um plugin de código aberto do laboratório da NVIDIA. Você escolhe o que o projeto precisa continuar fazendo.",
+      "destaque": ["nanolize", "código aberto"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "nanolize",
+        "direita": "funciona com",
+        "selo": "✓ grátis",
+        "linhas": [["Claude Code"], ["Codex"], ["Gemini"]],
+        "icone": "🧩"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Ele reescreve tudo numa pasta separada, confere com testes, e o seu código original fica intacto.",
+      "destaque": ["pasta separada", "intacto"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Como ele trabalha",
+        "direita": "ok",
+        "itens": ["Você marca o que manter", "Reescreve em outra branch", "Confere com testes"],
+        "riscar": false,
+        "icone": "✅"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": ["instalar o plugin", "escolher o que manter", "rodar no seu projeto"]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
