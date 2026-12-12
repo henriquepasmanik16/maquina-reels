@@ -285,5 +285,12 @@
     "id": "50-claude-desenha-icones",
     "tema": "Icon Design: o Claude Code desenha ícones no estilo dos que o seu app já usa e confere no fundo claro e no escuro antes de entregar",
     "media_id": "18085213766719942"
+  },
+  {
+    "data": "2026-12-12",
+    "hora": "09:17",
+    "id": "51-claude-video-de-lancamento",
+    "tema": "Explainer Video: o Claude Code transforma o seu projeto num vídeo de lançamento em 3D escrito em código e renderizado no seu computador, com narração e legenda",
+    "media_id": "18122380076014059"
   }
 ]
