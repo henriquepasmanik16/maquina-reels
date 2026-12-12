@@ -292,5 +292,12 @@
     "id": "51-claude-video-de-lancamento",
     "tema": "Explainer Video: o Claude Code transforma o seu projeto num vídeo de lançamento em 3D escrito em código e renderizado no seu computador, com narração e legenda",
     "media_id": "18122380076014059"
+  },
+  {
+    "data": "2026-12-12",
+    "hora": "15:52",
+    "id": "52-claude-enxuga-seu-codigo",
+    "tema": "nanolize: o Claude Code reescreve o seu repositório numa versão nano, mantendo o que você escolher, numa pasta separada e conferido com testes",
+    "media_id": "18088397042754189"
   }
 ]
