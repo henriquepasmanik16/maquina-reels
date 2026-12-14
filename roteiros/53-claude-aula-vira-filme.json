@@ -1,0 +1,84 @@
+{
+  "id": "53-claude-aula-vira-filme",
+  "titulo": "Cinematic Deck: o Claude Code transforma o roteiro da sua aula ou palestra numa apresentação em 3D com cara de filme, num único arquivo HTML que roda offline",
+  "fonte": "https://github.com/romanticamaj/cinematic-deck",
+  "capa": {
+    "texto": "Seus slides chatos viram",
+    "destaque": "um filme 3D"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Claude Code agora transforma a sua aula num filme em 3D que você apresenta cena por cena.",
+      "destaque": ["filme em 3D", "cena por cena"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "cinematic-deck",
+        "linhas": ["> transforma minha aula num filme", "  escrevendo a história...", "  > apresentação pronta"],
+        "hora": "agora",
+        "icone": "🎬"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Slide cheio de texto ninguém lembra. A turma olha pro celular e a sua ideia se perde.",
+      "destaque": ["ninguém lembra", "se perde"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Apresentação comum",
+        "direita": "chata",
+        "itens": ["Slide lotado de texto", "Plateia no celular", "Ninguém lembra depois"],
+        "riscar": false,
+        "icone": "😴"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Cinematic Deck é uma skill de código aberto. Você entrega o roteiro da aula e ele escreve uma história com personagem e câmera em movimento.",
+      "destaque": ["Cinematic Deck", "código aberto"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "Cinematic Deck",
+        "direita": "funciona com",
+        "selo": "✓ código aberto",
+        "linhas": [["Claude Code"], ["Codex"]],
+        "icone": "🧩"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "No fim sai um arquivo só, que abre em qualquer navegador sem internet, com slide de resumo e anotações pra quem apresenta.",
+      "destaque": ["arquivo só", "sem internet"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "O que você recebe",
+        "direita": "ok",
+        "itens": ["Um arquivo HTML offline", "Cenas 3D por ideia", "Slide de resumo e notas"],
+        "riscar": false,
+        "icone": "✅"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": ["instalar a skill", "mandar o roteiro da aula", "apresentar o filme"]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
