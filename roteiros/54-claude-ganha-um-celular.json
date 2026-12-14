@@ -1,0 +1,84 @@
+{
+  "id": "54-claude-ganha-um-celular",
+  "titulo": "DroidPod: aquele Android parado na gaveta vira o celular do seu agente, e o Claude lê suas notificações, abre apps e responde mensagens por ele",
+  "fonte": "https://github.com/HyunSeob/droidpod",
+  "capa": {
+    "texto": "Seu Android parado vira",
+    "destaque": "celular do Claude"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Aquele Android parado na gaveta agora vira o celular do seu agente de IA.",
+      "destaque": ["Android parado", "agente de IA"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "droidpod",
+        "linhas": ["> o que eu perdi enquanto estava fora?", "  lendo notificações...", "  > resumo pronto"],
+        "hora": "agora",
+        "icone": "📱"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Claude conversa com você, mas não encosta no celular. Responder mensagem e abrir app continua sendo trabalho seu.",
+      "destaque": ["não encosta", "trabalho seu"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Hoje",
+        "direita": "na mão",
+        "itens": ["Ler notificação por notificação", "Responder cada mensagem", "Trocar de app pra achar um dado"],
+        "riscar": false,
+        "icone": "😩"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O DroidPod é um app de código aberto. Você instala no Android, conecta no Claude como conector, e ele passa a ler a tela e tocar nos apps.",
+      "destaque": ["DroidPod", "código aberto"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "DroidPod",
+        "direita": "conecta com",
+        "selo": "✓ código aberto",
+        "linhas": [["Claude"], ["Claude Code"]],
+        "icone": "🔌"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Você pede: avisa que eu vou atrasar. Ele responde pela própria notificação. E bloqueia apps de banco e de senha por padrão.",
+      "destaque": ["vou atrasar", "bloqueia apps de banco"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "O que ele faz",
+        "direita": "ok",
+        "itens": ["Resume suas notificações", "Responde mensagens", "Abre apps e lê a tela"],
+        "riscar": false,
+        "icone": "✅"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": ["instalar o app no Android", "conectar no Claude", "fazer o primeiro pedido"]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
