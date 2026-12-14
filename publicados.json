@@ -307,5 +307,12 @@
     "tema": "Cinematic Deck: o Claude Code transforma o roteiro da sua aula ou palestra numa apresentação 3D com cara de filme, num único arquivo HTML que roda offline",
     "media_id": null,
     "nota": "create_video_post deu timeout (60s), mas o histórico de ações do Windsor mostra succeeded=true às 12:18:18 UTC; media_id não retornado"
+  },
+  {
+    "data": "2026-12-14",
+    "hora": "15:56",
+    "id": "54-claude-ganha-um-celular",
+    "tema": "DroidPod: aquele Android parado na gaveta vira o celular do seu agente, e o Claude lê suas notificações, abre apps e responde mensagens por ele",
+    "media_id": "17880196470587574"
   }
 ]
