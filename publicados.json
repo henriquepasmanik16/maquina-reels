@@ -299,5 +299,13 @@
     "id": "52-claude-enxuga-seu-codigo",
     "tema": "nanolize: o Claude Code reescreve o seu repositório numa versão nano, mantendo o que você escolher, numa pasta separada e conferido com testes",
     "media_id": "18088397042754189"
+  },
+  {
+    "data": "2026-12-14",
+    "hora": "09:18",
+    "id": "53-claude-aula-vira-filme",
+    "tema": "Cinematic Deck: o Claude Code transforma o roteiro da sua aula ou palestra numa apresentação 3D com cara de filme, num único arquivo HTML que roda offline",
+    "media_id": null,
+    "nota": "create_video_post deu timeout (60s), mas o histórico de ações do Windsor mostra succeeded=true às 12:18:18 UTC; media_id não retornado"
   }
 ]
