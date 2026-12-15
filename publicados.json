@@ -321,5 +321,13 @@
     "id": "55-claude-clica-no-seu-mac",
     "tema": "Freefall: você fala e o Claude clica no seu Mac, com ensaio antes e pedido de confirmação antes de enviar, apagar ou pagar",
     "media_id": "18052413863829632"
+  },
+  {
+    "data": "2026-12-15",
+    "hora": "15:54",
+    "id": "56-claude-escreve-na-sua-frente",
+    "tema": "owlr: você assiste o Claude Code editando seu código ao vivo no VS Code, e cada pedido vira um grupo de mudanças para revisar depois",
+    "media_id": null,
+    "nota": "create_video_post deu timeout (60s), mas o histórico de ações do Windsor mostra succeeded=true às 18:54:21 UTC; media_id não retornado"
   }
 ]
