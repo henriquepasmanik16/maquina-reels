@@ -1,0 +1,84 @@
+{
+  "id": "55-claude-clica-no-seu-mac",
+  "titulo": "Freefall: você fala e o Claude clica no seu Mac, com ensaio antes e pedido de confirmação antes de enviar, apagar ou pagar",
+  "fonte": "https://github.com/walidboulanouar/freefall",
+  "capa": {
+    "texto": "Você fala e o Claude",
+    "destaque": "clica no seu Mac"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Agora você fala o que quer e o Claude clica no seu Mac por você.",
+      "destaque": ["você fala", "clica no seu Mac"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "freefall",
+        "linhas": ["> acha o contato da Ana", "  abrindo Contatos...", "  > clicou na busca"],
+        "hora": "agora",
+        "icone": "🎙️"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "A IA te explica o passo a passo, mas quem abre o app, procura o botão e clica ainda é você.",
+      "destaque": ["passo a passo", "ainda é você"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Hoje",
+        "direita": "na mão",
+        "itens": ["Ler a resposta da IA", "Achar o botão certo", "Clicar e digitar tudo"],
+        "riscar": false,
+        "icone": "😩"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Freefall é um app de código aberto pro Mac. Você segura um atalho, fala, e ele vê a tela e age com o modelo que você escolher, inclusive o Claude.",
+      "destaque": ["Freefall", "código aberto"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "Freefall",
+        "direita": "funciona com",
+        "selo": "✓ código aberto",
+        "linhas": [["Claude"], ["Modelo no seu Mac"]],
+        "icone": "🖱️"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Antes de clicar de verdade, ele faz um ensaio e mostra onde vai agir. E pergunta antes de enviar, apagar ou pagar.",
+      "destaque": ["ensaio", "pergunta antes"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Com segurança",
+        "direita": "ok",
+        "itens": ["Ensaio sem clicar nada", "Confirma antes de enviar ou pagar", "Esc duas vezes para tudo"],
+        "riscar": false,
+        "icone": "✅"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": ["instalar no Mac", "escolher o Claude", "fazer o primeiro pedido"]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
