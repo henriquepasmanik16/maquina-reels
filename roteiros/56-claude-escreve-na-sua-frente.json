@@ -1,0 +1,84 @@
+{
+  "id": "56-claude-escreve-na-sua-frente",
+  "titulo": "owlr: você assiste o Claude Code editando seu código ao vivo no VS Code, e cada pedido vira um grupo de mudanças para revisar depois",
+  "fonte": "https://github.com/JJordan0C/owlr-ai",
+  "capa": {
+    "texto": "Veja o Claude Code",
+    "destaque": "escrevendo ao vivo"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Agora você assiste o Claude Code escrevendo o seu código, letra por letra, dentro do VS Code.",
+      "destaque": ["assiste", "letra por letra"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "owlr",
+        "linhas": ["> deixa o botão maior", "  Claude editando Botao.tsx...", "  > replay ao vivo"],
+        "hora": "agora",
+        "icone": "🦉"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Hoje o agente mexe em vários arquivos de uma vez, e no final você nem sabe o que mudou em cada pedido.",
+      "destaque": ["vários arquivos", "o que mudou"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Hoje",
+        "direita": "às cegas",
+        "itens": ["Agente mexe em tudo", "Você só vê o final", "Caçar o que mudou"],
+        "riscar": false,
+        "icone": "😵"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O owlr é uma extensão grátis de código aberto pro VS Code. Cada arquivo que o agente edita abre na sua tela e a mudança passa como um replay.",
+      "destaque": ["owlr", "replay"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "owlr",
+        "direita": "funciona com",
+        "selo": "✓ código aberto",
+        "linhas": [["Claude Code"], ["Codex"], ["Gemini CLI"]],
+        "icone": "🎬"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Você pode pausar, acelerar ou pular pro fim. E cada pedido vira um grupo de mudanças pra você revisar depois.",
+      "destaque": ["pausar", "cada pedido"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "No VS Code",
+        "direita": "ok",
+        "itens": ["Pausa, acelera ou pula", "Um grupo por pedido", "Tudo roda no seu computador"],
+        "riscar": false,
+        "icone": "✅"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": ["instalar no VS Code", "ligar no Claude Code", "assistir o primeiro pedido"]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
