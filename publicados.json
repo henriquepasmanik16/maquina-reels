@@ -314,5 +314,12 @@
     "id": "54-claude-ganha-um-celular",
     "tema": "DroidPod: aquele Android parado na gaveta vira o celular do seu agente, e o Claude lê suas notificações, abre apps e responde mensagens por ele",
     "media_id": "17880196470587574"
+  },
+  {
+    "data": "2026-12-15",
+    "hora": "09:17",
+    "id": "55-claude-clica-no-seu-mac",
+    "tema": "Freefall: você fala e o Claude clica no seu Mac, com ensaio antes e pedido de confirmação antes de enviar, apagar ou pagar",
+    "media_id": "18052413863829632"
   }
 ]
