@@ -87,3 +87,5 @@
 - BLOQUEIO CONTINUA (2026-12-15 manhã): leituras do Windsor pausadas (plano Free, 2 contas do Instagram); get_data recusado de novo. Comentários AGENTE não foram lidos nem respondidos. Post 55 publicou normal (media 18052413863829632).
 - PUBLICADO (2026-12-15 tarde, 15:54): videos/56-claude-escreve-na-sua-frente.mp4 (owlr, github.com/JJordan0C/owlr-ai). O create_video_post deu timeout (60s), mas o get_action_history do Windsor registra sucesso às 18:54:21 UTC; o media_id não veio na resposta.
 - BLOQUEIO CONTINUA (2026-12-15 tarde): leituras do Windsor pausadas (plano Free, 2 contas do Instagram); get_data recusado de novo. Comentários AGENTE não foram lidos nem respondidos e seguidores.csv não foi atualizado.
+- PUBLICADO (2026-12-16 manhã, 09:24, media 18665082979033554): videos/57-claude-desmonta-um-video.mp4 (reav, github.com/kunchenguid/reav) — gerado e publicado na rotina
+- BLOQUEIO CONTINUA (2026-12-16 manhã): leituras do Windsor pausadas (plano Free, 2 contas do Instagram); get_data recusado de novo. Comentários AGENTE não foram lidos nem respondidos. Post 57 publicou normal (media 18665082979033554).
