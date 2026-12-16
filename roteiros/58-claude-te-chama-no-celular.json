@@ -1,0 +1,124 @@
+{
+  "id": "58-claude-te-chama-no-celular",
+  "titulo": "Matter: o Claude Code, o Codex e outros agentes numa janela só, no Mac, no navegador e no celular, com o que precisa de você aparecendo primeiro",
+  "fonte": "https://github.com/current/matter",
+  "capa": {
+    "texto": "Seus agentes numa tela só",
+    "destaque": "até no celular"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Agora você cuida do Claude Code pelo celular, e o que precisa de você aparece primeiro.",
+      "destaque": [
+        "celular",
+        "primeiro"
+      ],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "Matter",
+        "linhas": [
+          "> precisa de você",
+          "  Claude: posso apagar a pasta?",
+          "  > A) sim   B) não"
+        ],
+        "hora": "agora",
+        "icone": "📲"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Hoje cada agente fica num terminal diferente, e você só descobre que ele travou numa pergunta quando volta pro computador.",
+      "destaque": [
+        "travou",
+        "volta"
+      ],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Hoje",
+        "direita": "espalhado",
+        "itens": [
+          "Um terminal por agente",
+          "Pergunta parada sem você ver",
+          "Preso na mesa"
+        ],
+        "riscar": false,
+        "icone": "😩"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Matter é grátis e de código aberto. Ele junta Claude Code, Codex e outros agentes numa janela só, usando as assinaturas que você já tem.",
+      "destaque": [
+        "Matter",
+        "janela só"
+      ],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "Matter junta",
+        "direita": "um lugar",
+        "selo": "✓ código aberto",
+        "linhas": [
+          [
+            "Claude Code"
+          ],
+          [
+            "Codex"
+          ],
+          [
+            "Outros agentes"
+          ]
+        ],
+        "icone": "🧩"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "As perguntas dos agentes viram opções pra escolher, e você pareia o celular com um link, pelo navegador.",
+      "destaque": [
+        "opções",
+        "celular"
+      ],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Você ganha",
+        "direita": "ok",
+        "itens": [
+          "Pendências no topo",
+          "Pergunta com opções",
+          "Mac, navegador e celular"
+        ],
+        "riscar": false,
+        "icone": "✅"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": [
+        "AGENTE"
+      ],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "instalar o Matter",
+          "ligar seus agentes",
+          "parear o celular"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
