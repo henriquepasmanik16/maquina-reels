@@ -336,5 +336,13 @@
     "id": "57-claude-desmonta-um-video",
     "tema": "reav: o Claude Code desmonta um vídeo que funciona, mede cada corte, fala e batida, e escreve uma receita para um vídeo original com as mesmas escolhas",
     "media_id": "18665082979033554"
+  },
+  {
+    "data": "2026-12-16",
+    "hora": "15:54",
+    "id": "58-claude-te-chama-no-celular",
+    "tema": "Matter: Claude Code, Codex e outros agentes numa janela só, no Mac, no navegador e no celular, com o que precisa de você aparecendo primeiro",
+    "media_id": null,
+    "nota": "create_video_post deu timeout (60s), mas o histórico de ações do Windsor mostra succeeded=true às 18:54:49 UTC; media_id não retornado"
   }
 ]
