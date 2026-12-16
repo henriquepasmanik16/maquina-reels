@@ -1,0 +1,84 @@
+{
+  "id": "57-claude-desmonta-um-video",
+  "titulo": "reav: o Claude Code desmonta um vídeo que funciona, mede cada corte, fala e batida, e escreve uma receita para você fazer um vídeo original com as mesmas escolhas",
+  "fonte": "https://github.com/kunchenguid/reav",
+  "capa": {
+    "texto": "O Claude descobre por que",
+    "destaque": "um vídeo prende"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Agora o Claude Code desmonta qualquer vídeo e te mostra por que ele prende.",
+      "destaque": ["desmonta", "prende"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "/reav",
+        "linhas": ["> /reav lê esse vídeo", "  medindo cortes e batidas...", "  > receita pronta"],
+        "hora": "agora",
+        "icone": "🎞️"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Você pergunta pra IA por que um vídeo funciona, e ela só te devolve um resumo do que acontece nele.",
+      "destaque": ["por que", "resumo"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Hoje",
+        "direita": "no chute",
+        "itens": ["IA só resume a história", "Ritmo fica invisível", "Você copia no olho"],
+        "riscar": false,
+        "icone": "🤷"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O reav é uma skill grátis de código aberto. Ele mede cada corte, cada fala e cada batida da música, com o tempo exato de cada um.",
+      "destaque": ["reav", "cada corte"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "reav mede",
+        "direita": "com tempo",
+        "selo": "✓ código aberto",
+        "linhas": [["Cortes e cenas"], ["Falas e batidas"], ["Luz e som"]],
+        "icone": "🔍"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Depois ele escreve uma receita pra você fazer um vídeo original com as mesmas escolhas. E tudo fica no seu computador.",
+      "destaque": ["receita", "original"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Você recebe",
+        "direita": "ok",
+        "itens": ["Análise com prova", "Receita pro seu vídeo", "Tudo no seu computador"],
+        "riscar": false,
+        "icone": "✅"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": ["instalar o reav", "mandar o vídeo", "pedir a receita"]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
