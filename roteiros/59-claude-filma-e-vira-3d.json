@@ -1,0 +1,104 @@
+{
+  "id": "59-claude-filma-e-vira-3d",
+  "titulo": "blender-anything: você filma um cômodo com o celular e o Claude Code reconstrói ele no Blender em tamanho real, dizendo o que mediu e o que chutou",
+  "fonte": "https://github.com/TiElixir/blender-anything",
+  "capa": {
+    "texto": "Filma a sala e vira",
+    "destaque": "3D no tamanho real"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Agora você filma a sua sala com o celular, e o Claude devolve ela em 3D, no tamanho real.",
+      "destaque": ["celular", "tamanho real"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "blender-anything",
+        "linhas": [
+          "> refaz essa sala no Blender",
+          "  o piso tem 60 cm",
+          "  montando a cena..."
+        ],
+        "hora": "agora",
+        "icone": "📱"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Modelar um ambiente de verdade dá trabalho: medir cada parede, cada móvel, e ainda acertar a luz.",
+      "destaque": ["medir", "luz"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Na mão",
+        "direita": "demorado",
+        "itens": [
+          "Medir parede por parede",
+          "Modelar cada móvel",
+          "Acertar a luz"
+        ],
+        "riscar": false,
+        "icone": "📏"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O blender-anything é uma skill grátis pro Claude Code. Ele descobre por onde a câmera passou, mede a cena por um tamanho conhecido e monta tudo no Blender.",
+      "destaque": ["skill grátis", "Blender"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "Do vídeo ao 3D",
+        "direita": "sozinho",
+        "selo": "✓ código aberto",
+        "linhas": [
+          ["Acha a câmera"],
+          ["Mede pela cerâmica"],
+          ["Monta no Blender"]
+        ],
+        "icone": "🧊"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Ele copia a luz do vídeo, refaz o mesmo movimento de câmera e te diz o que foi medido e o que foi chute.",
+      "destaque": ["luz", "chute"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Você recebe",
+        "direita": "ok",
+        "itens": [
+          "Luz igual à do vídeo",
+          "Mesmo movimento de câmera",
+          "Medido ou chutado, item a item"
+        ],
+        "riscar": false,
+        "icone": "✅"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "instalar a skill",
+          "filmar do jeito certo",
+          "pedir pro Claude"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
