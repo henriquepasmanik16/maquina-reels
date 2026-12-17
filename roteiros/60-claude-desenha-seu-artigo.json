@@ -1,0 +1,104 @@
+{
+  "id": "60-claude-desenha-seu-artigo",
+  "titulo": "PaperDraw: o Claude Code desenha as figuras e tabelas do seu artigo científico, com várias versões pra você escolher, revisão contra os dados e tudo instalado no LaTeX",
+  "fonte": "https://github.com/xzx34/PaperDraw",
+  "capa": {
+    "texto": "O Claude desenha as figuras",
+    "destaque": "do seu artigo"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Agora o Claude desenha as figuras do seu artigo científico, e você só escolhe a mais bonita.",
+      "destaque": ["figuras", "escolhe"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "PaperDraw",
+        "linhas": [
+          "> desenha a Figura 1 do meu artigo",
+          "  lendo o texto do artigo...",
+          "  desenhando as versões..."
+        ],
+        "hora": "agora",
+        "icone": "🎨"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Quem escreve artigo sabe: o texto fica pronto, mas a figura principal e os gráficos dos resultados tomam dias.",
+      "destaque": ["figura principal", "dias"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Na mão",
+        "direita": "demorado",
+        "itens": [
+          "Montar a figura principal",
+          "Refazer cada gráfico",
+          "Formatar as tabelas"
+        ],
+        "riscar": false,
+        "icone": "😩"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O PaperDraw é código aberto e roda no Claude Code. Vários modelos leem o seu artigo e desenham a mesma figura, cada um do seu jeito.",
+      "destaque": ["código aberto", "Claude Code"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "Como funciona",
+        "direita": "sozinho",
+        "selo": "✓ código aberto",
+        "linhas": [
+          ["Lê o seu artigo"],
+          ["Desenha várias versões"],
+          ["Você escolhe uma"]
+        ],
+        "icone": "🧑‍🎨"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Depois ele refina a escolhida, confere contra os seus dados e já coloca a figura no seu arquivo LaTeX.",
+      "destaque": ["confere", "LaTeX"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Você recebe",
+        "direita": "ok",
+        "itens": [
+          "Figura refinada",
+          "Conferida com os dados",
+          "Instalada no LaTeX"
+        ],
+        "riscar": false,
+        "icone": "✅"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "baixar o PaperDraw",
+          "instalar pelo Claude",
+          "pedir a Figura 1"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
