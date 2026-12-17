@@ -344,5 +344,12 @@
     "tema": "Matter: Claude Code, Codex e outros agentes numa janela só, no Mac, no navegador e no celular, com o que precisa de você aparecendo primeiro",
     "media_id": null,
     "nota": "create_video_post deu timeout (60s), mas o histórico de ações do Windsor mostra succeeded=true às 18:54:49 UTC; media_id não retornado"
+  },
+  {
+    "data": "2026-12-17",
+    "hora": "09:21",
+    "id": "59-claude-filma-e-vira-3d",
+    "tema": "blender-anything: você filma um cômodo com o celular e o Claude Code reconstrói ele no Blender em tamanho real, com a luz do vídeo e dizendo o que mediu e o que chutou",
+    "media_id": "17952158298364504"
   }
 ]
