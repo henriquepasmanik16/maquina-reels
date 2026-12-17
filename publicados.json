@@ -351,5 +351,12 @@
     "id": "59-claude-filma-e-vira-3d",
     "tema": "blender-anything: você filma um cômodo com o celular e o Claude Code reconstrói ele no Blender em tamanho real, com a luz do vídeo e dizendo o que mediu e o que chutou",
     "media_id": "17952158298364504"
+  },
+  {
+    "data": "2026-12-17",
+    "hora": "15:55",
+    "id": "60-claude-desenha-seu-artigo",
+    "tema": "PaperDraw: vários modelos leem o seu artigo científico e desenham a mesma figura, você escolhe, e o Claude Code refina, confere com os dados e instala no LaTeX",
+    "media_id": "17993149467088667"
   }
 ]
