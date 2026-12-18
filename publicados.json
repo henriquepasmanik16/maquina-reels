@@ -365,5 +365,12 @@
     "id": "61-claude-le-sua-planta",
     "tema": "Maiyulao CAD: o Claude Code abre, mede e confere plantas DWG e DXF sem programa de CAD, contando portas, calculando áreas e comparando versões no seu computador",
     "media_id": "17928875796445055"
+  },
+  {
+    "data": "2026-12-18",
+    "hora": "15:58",
+    "id": "62-claude-prova-seu-codigo",
+    "tema": "code-proof: skill grátis e de código aberto da pesquisa da Meta que faz o Claude Code caçar bug com prova matemática em Lean e repetir o erro no código real",
+    "media_id": "18102315455656540"
   }
 ]
