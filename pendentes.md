@@ -98,3 +98,4 @@
 - PUBLICADO (2026-12-18 manhã, 09:19, media 17928875796445055): videos/61-claude-le-sua-planta.mp4 (Maiyulao CAD, github.com/daugf2527/maiyulao-cad) — gerado e publicado na rotina
 - BLOQUEIO CONTINUA (2026-12-18 manhã): leituras do Windsor pausadas (plano Free, 2 contas do Instagram); get_data recusado de novo. Comentários AGENTE não foram lidos nem respondidos. Post 61 publicou normal (media 17928875796445055).
 - PUBLICADO (2026-12-18 tarde, 15:58, media 18102315455656540): videos/62-claude-prova-seu-codigo.mp4 (code-proof, github.com/facebookresearch/code-proof) — gerado e publicado na rotina
+- BLOQUEIO CONTINUA (2026-12-18 tarde): leituras do Windsor pausadas (plano Free, 2 contas do Instagram); get_data recusado de novo. Comentários AGENTE não foram lidos nem respondidos e seguidores.csv não foi atualizado. Post 62 publicou normal (media 18102315455656540).
