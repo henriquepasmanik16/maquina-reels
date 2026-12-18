@@ -1,0 +1,124 @@
+{
+  "id": "61-claude-le-sua-planta",
+  "titulo": "Maiyulao CAD: o Claude Code abre, mede e confere plantas DWG e DXF sem precisar de programa de CAD, tudo no seu computador, sem subir o desenho",
+  "fonte": "https://github.com/daugf2527/maiyulao-cad",
+  "capa": {
+    "texto": "O Claude abre sua planta",
+    "destaque": "sem AutoCAD"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Agora o Claude abre aquela planta DWG que você não consegue abrir, e ainda mede tudo pra você.",
+      "destaque": [
+        "planta DWG",
+        "mede"
+      ],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "Maiyulao CAD",
+        "linhas": [
+          "> abre a planta e mede as salas",
+          "  lendo camadas e blocos...",
+          "  calculando as áreas..."
+        ],
+        "hora": "agora",
+        "icone": "📐"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O arquiteto manda o arquivo, você não tem programa de CAD, e medir tudo na mão leva a tarde inteira.",
+      "destaque": [
+        "programa de CAD",
+        "na mão"
+      ],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Na mão",
+        "direita": "demorado",
+        "itens": [
+          "Abrir o arquivo DWG",
+          "Contar portas e janelas",
+          "Medir área de cada sala"
+        ],
+        "riscar": false,
+        "icone": "😩"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Maiyulao CAD é grátis, código aberto, e liga no Claude Code. Ele lê o desenho de verdade, não um print, no seu computador.",
+      "destaque": [
+        "grátis",
+        "de verdade"
+      ],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "Como funciona",
+        "direita": "local",
+        "selo": "✓ código aberto",
+        "linhas": [
+          [
+            "Lê DWG e DXF"
+          ],
+          [
+            "Sem programa de CAD"
+          ],
+          [
+            "Desenho não sai da máquina"
+          ]
+        ],
+        "icone": "🏗️"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Você pede: conta as portas, calcula as áreas, compara duas versões. E ele pega cota que não bate com o desenho.",
+      "destaque": [
+        "compara",
+        "cota"
+      ],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Você recebe",
+        "direita": "ok",
+        "itens": [
+          "Portas e áreas em planilha",
+          "Mudanças marcadas em vermelho",
+          "Cotas suspeitas circuladas"
+        ],
+        "riscar": false,
+        "icone": "✅"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": [
+        "AGENTE"
+      ],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "instalar pelo Claude",
+          "abrir a sua planta",
+          "pedir as medidas"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
