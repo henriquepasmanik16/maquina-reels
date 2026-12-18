@@ -1,0 +1,104 @@
+{
+  "id": "62-claude-prova-seu-codigo",
+  "titulo": "code-proof: skill grátis e de código aberto que faz o Claude Code caçar bug no seu código com prova matemática em Lean e testar o erro no código de verdade",
+  "fonte": "https://github.com/facebookresearch/code-proof",
+  "capa": {
+    "texto": "O Claude caça bug",
+    "destaque": "com prova matemática"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Agora o Claude acha bug no seu código com prova matemática, não com palpite.",
+      "destaque": ["bug", "prova matemática"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "code-proof",
+        "linhas": [
+          "> confere essa função contra a descrição",
+          "  montando o modelo em Lean...",
+          "  procurando um contraexemplo..."
+        ],
+        "hora": "agora",
+        "icone": "🧮"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O teste passa, a revisão aprova, e o bug aparece justo no caso que ninguém pensou em testar.",
+      "destaque": ["ninguém pensou"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Hoje",
+        "direita": "no escuro",
+        "itens": [
+          "Testes passando",
+          "Revisão aprovada",
+          "Bug no caso esquecido"
+        ],
+        "riscar": false,
+        "icone": "🐛"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O code-proof é uma skill grátis e de código aberto, da pesquisa da Meta, que roda no Claude Code. Ele traduz a função pra matemática e tenta provar que ela faz o que promete.",
+      "destaque": ["grátis", "provar"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "Como funciona",
+        "direita": "Lean 4",
+        "selo": "✓ código aberto",
+        "linhas": [
+          ["Funciona em qualquer linguagem"],
+          ["Não mexe no seu código"],
+          ["Diz o que não conferiu"]
+        ],
+        "icone": "🔬"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Quando a prova falha, ele te devolve o exemplo que quebra e roda esse exemplo no seu código de verdade. Aí não é suspeita, é bug confirmado.",
+      "destaque": ["exemplo que quebra", "bug confirmado"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Você recebe",
+        "direita": "relatório",
+        "itens": [
+          "A entrada que quebra",
+          "O erro repetido no código real",
+          "O que ficou de fora"
+        ],
+        "riscar": false,
+        "icone": "✅"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "instalar no Claude Code",
+          "escolher a função",
+          "pedir a checagem"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
