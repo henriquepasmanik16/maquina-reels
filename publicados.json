@@ -358,5 +358,12 @@
     "id": "60-claude-desenha-seu-artigo",
     "tema": "PaperDraw: vários modelos leem o seu artigo científico e desenham a mesma figura, você escolhe, e o Claude Code refina, confere com os dados e instala no LaTeX",
     "media_id": "17993149467088667"
+  },
+  {
+    "data": "2026-12-18",
+    "hora": "09:19",
+    "id": "61-claude-le-sua-planta",
+    "tema": "Maiyulao CAD: o Claude Code abre, mede e confere plantas DWG e DXF sem programa de CAD, contando portas, calculando áreas e comparando versões no seu computador",
+    "media_id": "17928875796445055"
   }
 ]
