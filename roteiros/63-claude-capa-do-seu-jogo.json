@@ -1,0 +1,104 @@
+{
+  "id": "63-claude-capa-do-seu-jogo",
+  "titulo": "Virality Skills: skill de código aberto que faz o Claude Code estudar as capas dos jogos mais jogados do Roblox no seu gênero e criar a capa do seu jogo",
+  "fonte": "https://github.com/Intelfy-Co/virality-skills",
+  "capa": {
+    "texto": "O Claude faz a capa",
+    "destaque": "do seu jogo"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Agora o Claude cria a capa do seu jogo no Roblox estudando as capas dos jogos que mais bombam.",
+      "destaque": ["capa", "mais bombam"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "roblox-thumbnails",
+        "linhas": [
+          "> faz a capa do meu jogo de fazenda",
+          "  buscando capas do mesmo gênero...",
+          "  comparando as mais jogadas..."
+        ],
+        "hora": "agora",
+        "icone": "🎮"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Você passa semanas no jogo, mas a capa sai no chute. E é a capa que decide se alguém clica.",
+      "destaque": ["no chute", "clica"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Hoje",
+        "direita": "no chute",
+        "itens": [
+          "Jogo pronto",
+          "Capa feita às pressas",
+          "Ninguém clica"
+        ],
+        "riscar": false,
+        "icone": "🤷"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Virality Skills é uma skill de código aberto que roda no Claude Code. Ela olha as capas dos jogos mais jogados do seu gênero e resume o que elas fazem diferente das que ninguém joga.",
+      "destaque": ["código aberto", "fazem diferente"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "Como funciona",
+        "direita": "Roblox",
+        "selo": "✓ código aberto",
+        "linhas": [
+          ["Busca capas do seu gênero"],
+          ["Compara as mais jogadas"],
+          ["Escreve o briefing da capa"]
+        ],
+        "icone": "🔍"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Depois ela gera as imagens, joga fora as ruins e te entrega a capa e o ícone prontos pra subir.",
+      "destaque": ["joga fora as ruins", "prontos pra subir"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Você recebe",
+        "direita": "pronto",
+        "itens": [
+          "Briefing baseado no gênero",
+          "Capa e ícone gerados",
+          "Arquivos prontos pra subir"
+        ],
+        "riscar": false,
+        "icone": "🖼️"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "instalar no Claude Code",
+          "descrever o seu jogo",
+          "pedir a capa"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
