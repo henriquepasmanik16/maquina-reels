@@ -380,5 +380,12 @@
     "tema": "Virality Skills: skill de código aberto que faz o Claude Code estudar as capas dos jogos mais jogados do Roblox no seu gênero e montar a capa e o ícone do seu jogo, prontos pra subir",
     "media_id": null,
     "nota": "create_video_post deu timeout (60s), mas o histórico de ações do Windsor mostra succeeded=true às 12:18:54 UTC; media_id não retornado"
+  },
+  {
+    "data": "2026-12-19",
+    "hora": "15:58",
+    "id": "64-claude-app-da-sua-casa",
+    "tema": "NEOs Home Assistant Dashboard Kit: skills grátis que fazem o Claude Code ler a sua casa inteligente, mostrar o desenho de cada tela e escrever apps próprios para celular, tablet, Mac, Apple TV e relógio",
+    "media_id": "17868412929695435"
   }
 ]
