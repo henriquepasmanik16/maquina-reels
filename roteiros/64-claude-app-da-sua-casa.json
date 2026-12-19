@@ -1,0 +1,124 @@
+{
+  "id": "64-claude-app-da-sua-casa",
+  "titulo": "NEOs Home Assistant Dashboard Kit: skills grátis que fazem o Claude Code escrever apps próprios da sua casa inteligente, para celular, tablet, Mac, Apple TV e relógio",
+  "fonte": "https://github.com/distinctperspective/neos-home-assistant-dashboard-kit",
+  "capa": {
+    "texto": "O Claude cria o app",
+    "destaque": "da sua casa"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Agora o Claude escreve um aplicativo só seu pra controlar a sua casa inteligente.",
+      "destaque": [
+        "só seu",
+        "casa inteligente"
+      ],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "minha-casa",
+        "linhas": [
+          "> o que eu consigo montar com a minha casa?",
+          "  lendo luzes, câmeras e sensores...",
+          "  sugerindo por onde começar..."
+        ],
+        "hora": "agora",
+        "icone": "🏠"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Quem usa Home Assistant conhece: o painel fica pesado e quebra a cada atualização.",
+      "destaque": [
+        "pesado",
+        "quebra"
+      ],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Hoje",
+        "direita": "painel lento",
+        "itens": [
+          "Mais um card instalado",
+          "Atualização quebra tudo",
+          "App igual pra todo mundo"
+        ],
+        "riscar": false,
+        "icone": "😩"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O NEOs Dashboard Kit é um pacote de skills grátis pro Claude Code. Ele lê a sua casa e mostra o desenho de cada tela antes de construir.",
+      "destaque": [
+        "skills grátis",
+        "antes de construir"
+      ],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "Como funciona",
+        "direita": "Home Assistant",
+        "selo": "✓ código aberto",
+        "linhas": [
+          [
+            "Lê a casa pelo MCP"
+          ],
+          [
+            "Mostra o desenho da tela"
+          ],
+          [
+            "Constrói depois do seu ok"
+          ]
+        ],
+        "icone": "🧩"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "E o resultado são apps de verdade: no celular, no tablet da parede, no Mac, na Apple TV e no relógio.",
+      "destaque": [
+        "apps de verdade",
+        "relógio"
+      ],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Você ganha",
+        "direita": "nativo",
+        "itens": [
+          "App no celular e tablet",
+          "App no Mac e Apple TV",
+          "App no relógio e widgets"
+        ],
+        "riscar": false,
+        "icone": "📱"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": [
+        "AGENTE"
+      ],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "fazer backup da casa",
+          "instalar no Claude Code",
+          "pedir a primeira tela"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
