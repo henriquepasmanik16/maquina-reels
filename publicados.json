@@ -394,5 +394,12 @@
     "id": "65-claude-modela-em-3d",
     "tema": "Bob: você descreve um objeto em palavras e o Claude Code entrega o modelo 3D, com imagem, vídeo girando e arquivo GLB ou STL, usando um motor 3D de código aberto que confere cada peça",
     "media_id": "18482528686190537"
+  },
+  {
+    "data": "2026-12-21",
+    "hora": "15:58",
+    "id": "66-claude-faz-desenho-animado",
+    "tema": "cartoon-shorts-kit: kit grátis com skill que faz o Claude Code montar shorts verticais de desenho animado, com personagens 2D num cenário 3D em código, conferindo a câmera e pedindo seu ok em quatro paradas",
+    "media_id": "18481624765188166"
   }
 ]
