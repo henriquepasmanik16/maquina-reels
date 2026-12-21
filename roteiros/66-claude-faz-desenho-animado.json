@@ -1,0 +1,105 @@
+{
+  "id": "66-claude-faz-desenho-animado",
+  "titulo": "cartoon-shorts-kit: kit grátis com skill para o Claude Code montar shorts verticais de desenho animado, com personagens 2D num cenário 3D, feitos em código e conferidos antes de renderizar",
+  "fonte": "https://github.com/WinkLore/cartoon-shorts-kit",
+  "capa": {
+    "texto": "O Claude faz seu",
+    "destaque": "desenho animado"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Agora o Claude monta um desenho animado vertical inteiro pra você, do roteiro ao vídeo.",
+      "destaque": ["desenho animado", "roteiro ao vídeo"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "meu-short",
+        "linhas": [
+          "> um short de piratas no convés",
+          "  escrevendo o roteiro...",
+          "  montando o cenário..."
+        ],
+        "hora": "agora",
+        "icone": "🎬"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Animação sempre pediu estúdio, programa caro e semanas mexendo quadro por quadro.",
+      "destaque": ["estúdio", "quadro por quadro"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Hoje",
+        "direita": "trabalhoso",
+        "itens": [
+          "Programa caro de animação",
+          "Personagem desenhado à mão",
+          "Câmera ajustada no olho"
+        ],
+        "riscar": false,
+        "icone": "😩"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O cartoon shorts kit é uma skill grátis pro Claude Code. Ele cria personagens 2D num mundo 3D, tudo em código, e confere a câmera antes de renderizar.",
+      "destaque": ["skill grátis", "mundo 3D"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "Como funciona",
+        "direita": "Claude Code",
+        "selo": "✓ grátis",
+        "linhas": [
+          ["Escreve o roteiro e o cenário"],
+          ["Anima os personagens"],
+          ["Confere câmera e contatos"]
+        ],
+        "icone": "🏴‍☠️"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "E ele para pra pedir seu ok na ideia, no roteiro, no cenário e no vídeo final. A voz é a sua.",
+      "destaque": ["seu ok", "voz é a sua"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Você aprova",
+        "direita": "em 4 paradas",
+        "itens": [
+          "A ideia",
+          "O roteiro",
+          "O cenário",
+          "O vídeo final"
+        ],
+        "riscar": false,
+        "icone": "✅"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "baixar o kit",
+          "colocar na pasta de skills",
+          "pedir o seu short"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
