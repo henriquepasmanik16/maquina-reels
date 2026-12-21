@@ -1,0 +1,104 @@
+{
+  "id": "65-claude-modela-em-3d",
+  "titulo": "Bob: motor de modelagem 3D feito para agentes; você pede em palavras e o Claude Code escreve o script, lê as checagens, corrige os próprios erros e entrega imagem, vídeo e modelo GLB ou STL",
+  "fonte": "https://github.com/Bndrwe/bob",
+  "capa": {
+    "texto": "O Claude modela em 3D",
+    "destaque": "só com palavras"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Agora você descreve um objeto em palavras e o Claude te entrega o modelo 3D pronto.",
+      "destaque": ["em palavras", "modelo 3D"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "meu-objeto",
+        "linhas": [
+          "> uma caneca branca numa mesa de madeira",
+          "  escrevendo o script...",
+          "  conferindo cada peça..."
+        ],
+        "hora": "agora",
+        "icone": "☕"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Modelar em 3D sempre foi coisa de quem passou meses aprendendo um programa difícil.",
+      "destaque": ["meses", "difícil"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Hoje",
+        "direita": "curva longa",
+        "itens": [
+          "Programa cheio de botões",
+          "Peça que não fecha",
+          "Erro só aparece no final"
+        ],
+        "riscar": false,
+        "icone": "😵"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Bob é um motor 3D de código aberto feito pra agentes. O Claude escreve o script, lê o relatório de cada peça e corrige sozinho o que ficou torto.",
+      "destaque": ["código aberto", "corrige sozinho"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "Como funciona",
+        "direita": "Claude Code",
+        "selo": "✓ código aberto",
+        "linhas": [
+          ["Escreve o script da peça"],
+          ["Lê o relatório de cada parte"],
+          ["Conserta e renderiza"]
+        ],
+        "icone": "🧊"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "No fim você recebe a imagem, o vídeo girando e o arquivo pra abrir no Blender ou mandar pra impressora 3D.",
+      "destaque": ["impressora 3D", "Blender"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Você ganha",
+        "direita": "pronto",
+        "itens": [
+          "Imagem com luz realista",
+          "Vídeo girando o objeto",
+          "Arquivo GLB ou STL"
+        ],
+        "riscar": false,
+        "icone": "🖨️"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "instalar no Claude Code",
+          "descrever o objeto",
+          "pedir o arquivo STL"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
