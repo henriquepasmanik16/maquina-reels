@@ -401,5 +401,12 @@
     "id": "66-claude-faz-desenho-animado",
     "tema": "cartoon-shorts-kit: kit grátis com skill que faz o Claude Code montar shorts verticais de desenho animado, com personagens 2D num cenário 3D em código, conferindo a câmera e pedindo seu ok em quatro paradas",
     "media_id": "18481624765188166"
+  },
+  {
+    "data": "2026-12-22",
+    "hora": "09:18",
+    "id": "67-claude-revisa-seu-jogo",
+    "tema": "GameDev Craft: pacote grátis de 20 skills pro Claude Code que revisa seu jogo pelo caminho do jogador antes da demo, ordena o que trava e o que melhora e termina com a próxima tarefa e um teste por conserto",
+    "media_id": "18092393432311777"
   }
 ]
