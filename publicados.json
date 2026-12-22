@@ -408,5 +408,13 @@
     "id": "67-claude-revisa-seu-jogo",
     "tema": "GameDev Craft: pacote grátis de 20 skills pro Claude Code que revisa seu jogo pelo caminho do jogador antes da demo, ordena o que trava e o que melhora e termina com a próxima tarefa e um teste por conserto",
     "media_id": "18092393432311777"
+  },
+  {
+    "data": "2026-12-22",
+    "hora": "15:55",
+    "id": "68-claude-site-3d-com-uma-foto",
+    "tema": "Immersive Section: skill grátis que faz o Claude transformar uma imagem de referência e uma ideia falada do seu jeito numa seção de site em 3D que anda conforme a pessoa rola a página",
+    "media_id": null,
+    "nota": "create_video_post deu timeout (60s), mas o histórico de ações do Windsor mostra succeeded=true às 18:55:55 UTC; media_id não retornado"
   }
 ]
