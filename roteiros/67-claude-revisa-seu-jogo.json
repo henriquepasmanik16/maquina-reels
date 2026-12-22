@@ -1,0 +1,105 @@
+{
+  "id": "67-claude-revisa-seu-jogo",
+  "titulo": "GameDev Craft: 20 skills grátis para o Claude Code revisar seu jogo antes da demo, apontar o que travaria o jogador e dizer o que consertar primeiro, com lições de dois jogos de navegador lançados",
+  "fonte": "https://github.com/ndragun92/gamedev-craft",
+  "capa": {
+    "texto": "O Claude revisa seu",
+    "destaque": "jogo antes de lançar"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Agora o Claude joga o seu jogo como um jogador e te diz o que consertar antes de lançar.",
+      "destaque": ["joga o seu jogo", "antes de lançar"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "meu-jogo",
+        "linhas": [
+          "> /gamedev-craft-audit",
+          "  revisando para a demo...",
+          "  separando o que testou do que supôs"
+        ],
+        "hora": "agora",
+        "icone": "🎮"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Quem faz jogo sozinho só descobre o problema quando o jogador já desistiu.",
+      "destaque": ["sozinho", "já desistiu"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Na demo",
+        "direita": "sem revisão",
+        "itens": [
+          "Tela preta no carregamento",
+          "Personagem tremendo",
+          "Jogador perdido na fase"
+        ],
+        "riscar": false,
+        "icone": "😩"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O GameDev Craft é um pacote grátis de vinte skills pro Claude Code, com lições de dois jogos de navegador que já foram lançados.",
+      "destaque": ["vinte skills", "grátis"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "Skills",
+        "direita": "Claude Code",
+        "selo": "✓ grátis",
+        "linhas": [
+          ["Auditoria do jogo"],
+          ["Movimento e câmera"],
+          ["Fases e tutorial"]
+        ],
+        "icone": "🕹️"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "A auditoria segue o caminho do jogador, ordena o que trava e o que melhora, e termina com a próxima tarefa e um teste pra cada conserto.",
+      "destaque": ["caminho do jogador", "próxima tarefa"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Relatório",
+        "direita": "auditoria",
+        "itens": [
+          "O que trava o jogador",
+          "O que melhora",
+          "Um teste por conserto",
+          "A próxima tarefa"
+        ],
+        "riscar": false,
+        "icone": "✅"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "baixar as skills",
+          "colocar na pasta do jogo",
+          "pedir a auditoria"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
