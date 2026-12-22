@@ -1,0 +1,105 @@
+{
+  "id": "68-claude-site-3d-com-uma-foto",
+  "titulo": "Immersive Section: skill grátis que faz o Claude transformar uma imagem de referência e uma ideia falada do seu jeito numa seção de site em 3D que anda conforme a pessoa rola a página",
+  "fonte": "https://github.com/DanteboIz420/immersive-section-skill",
+  "capa": {
+    "texto": "O Claude faz seu site",
+    "destaque": "em 3D com uma foto"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Agora você manda uma foto pro Claude e ele devolve uma parte do seu site em 3D que se mexe quando a pessoa rola.",
+      "destaque": ["uma foto", "em 3D"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "minha-loja",
+        "linhas": [
+          "> foto-da-vela.jpg",
+          "  \"escuro, um fósforo acende a vela\"",
+          "  montando a seção em 3D..."
+        ],
+        "hora": "agora",
+        "icone": "🕯️"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Site com efeito de cinema sempre pediu programador caro ou um prompt perfeito.",
+      "destaque": ["programador caro", "prompt perfeito"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Antes",
+        "direita": "sem a skill",
+        "itens": [
+          "Página parada",
+          "Efeito que só faz fade",
+          "Prompt enorme e confuso"
+        ],
+        "riscar": false,
+        "icone": "😩"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "A Immersive Section é uma skill grátis pro Claude. Você fala do seu jeito, meio bagunçado mesmo, e ela entende o que você quis dizer.",
+      "destaque": ["skill grátis", "do seu jeito"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "Você manda",
+        "direita": "Claude",
+        "selo": "✓ grátis",
+        "linhas": [
+          ["Uma imagem de referência"],
+          ["A ideia falada por voz"],
+          ["Um ajuste depois"]
+        ],
+        "icone": "🖼️"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Ele monta a cena com a câmera andando, luz de verdade, funcionando no celular, e tira print pra corrigir o que ficou fraco antes de te entregar.",
+      "destaque": ["câmera andando", "no celular"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Entrega",
+        "direita": "index.html",
+        "itens": [
+          "Câmera que viaja na rolagem",
+          "Luz e brilho de verdade",
+          "Funciona no celular",
+          "Confere antes de entregar"
+        ],
+        "riscar": false,
+        "icone": "✅"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "baixar a skill",
+          "subir no Claude",
+          "mandar a foto e a ideia"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
