@@ -1,0 +1,125 @@
+{
+  "id": "69-claude-procura-vaga",
+  "titulo": "Agente de vagas: skill grátis em português que faz o Claude procurar vagas que combinam com o seu currículo, se candidatar com informações verdadeiras pelo seu Chrome e mandar um relatório no fim",
+  "fonte": "https://github.com/arthcc/agente-de-vagas",
+  "capa": {
+    "texto": "O Claude procura emprego",
+    "destaque": "por você"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Agora o Claude procura vaga de emprego por você e ainda se candidata às que combinam com o seu currículo.",
+      "destaque": [
+        "vaga de emprego",
+        "se candidata"
+      ],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "agente-de-vagas",
+        "linhas": [
+          "> curriculo.pdf",
+          "  rodar vagas",
+          "  procurando vagas que combinam..."
+        ],
+        "hora": "agora",
+        "icone": "💼"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Caçar vaga cansa: site atrás de site e o mesmo formulário de novo.",
+      "destaque": [
+        "site atrás de site",
+        "mesmo formulário"
+      ],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Antes",
+        "direita": "na mão",
+        "itens": [
+          "Abrir site por site",
+          "Preencher o mesmo formulário",
+          "Perder a conta das candidaturas"
+        ],
+        "riscar": false,
+        "icone": "😩"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Agente de vagas é uma skill grátis, em português. Ela lê seu currículo e procura no LinkedIn, na Gupy e nos sites das empresas.",
+      "destaque": [
+        "skill grátis",
+        "em português"
+      ],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "Onde procura",
+        "direita": "Claude",
+        "selo": "✓ grátis",
+        "linhas": [
+          [
+            "LinkedIn"
+          ],
+          [
+            "Gupy"
+          ],
+          [
+            "Site das empresas"
+          ]
+        ],
+        "icone": "🔎"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Você aprova as primeiras vagas, ele não inventa nada sobre você e, no fim, manda um relatório com o que ficou pendente.",
+      "destaque": [
+        "você aprova",
+        "relatório"
+      ],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Relatório",
+        "direita": "fim da rodada",
+        "itens": [
+          "Você aprova as primeiras vagas",
+          "Responde só com o seu currículo",
+          "Não repete vaga já enviada",
+          "Lista testes e pendências"
+        ],
+        "riscar": false,
+        "icone": "✅"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": [
+        "AGENTE"
+      ],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "baixar a skill",
+          "ativar no Claude",
+          "mandar o currículo"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
