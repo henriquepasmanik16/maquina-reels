@@ -1,0 +1,101 @@
+{
+  "id": "70-claude-diagrama-pronto",
+  "titulo": "svgdiagram: servidor MCP e skill grátis que dão ao Claude Code mais de mil modelos de diagrama, desenhados no seu computador, sem chave de API, a partir do conteúdo que o Claude escreve",
+  "fonte": "https://github.com/tonyzedginidze/svgdiagram",
+  "capa": {
+    "texto": "O Claude desenha diagrama",
+    "destaque": "de apresentação"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Agora o Claude desenha o diagrama do seu projeto com cara de apresentação profissional, de graça.",
+      "destaque": ["diagrama", "de graça"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "svgdiagram",
+        "linhas": [
+          "> desenha a arquitetura deste projeto",
+          "  escolhendo o modelo...",
+          "  docs/arquitetura.svg pronto"
+        ],
+        "hora": "agora",
+        "icone": "📐"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Quando a IA desenha sozinha, sai caixa torta, texto cortado e seta para todo lado.",
+      "destaque": ["caixa torta", "texto cortado"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Diagrama da IA",
+        "direita": "sem modelo",
+        "itens": [
+          "Caixa torta",
+          "Texto cortado",
+          "Seta para todo lado"
+        ],
+        "riscar": false,
+        "icone": "😵"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O svgdiagram é uma skill e um servidor MCP grátis. O Claude só escolhe o modelo e escreve o conteúdo, e o desenho sai certinho.",
+      "destaque": ["servidor MCP", "escolhe o modelo"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "Tipos de modelo",
+        "direita": "Claude",
+        "selo": "✓ grátis",
+        "linhas": [["Arquitetura"], ["Linha do tempo"], ["Fluxograma"], ["Comparação"]],
+        "icone": "🧩"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "São mais de mil modelos, tudo roda no seu computador, sem chave de API, e você escolhe tema claro ou escuro.",
+      "destaque": ["mais de mil modelos", "sem chave de API"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "O que vem",
+        "direita": "no README",
+        "itens": [
+          "Mais de mil modelos prontos",
+          "Roda no seu computador",
+          "Sem chave de API",
+          "Tema claro ou escuro"
+        ],
+        "riscar": false,
+        "icone": "✅"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "instalar a skill",
+          "ligar no Claude Code",
+          "pedir o primeiro diagrama"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
