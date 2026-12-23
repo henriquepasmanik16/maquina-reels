@@ -423,5 +423,12 @@
     "id": "69-claude-procura-vaga",
     "tema": "Agente de vagas: skill grátis em português que faz o Claude procurar vagas que combinam com o seu currículo, se candidatar com informações verdadeiras e mandar um relatório no fim",
     "media_id": "17935418469427431"
+  },
+  {
+    "data": "2026-12-23",
+    "hora": "15:53",
+    "id": "70-claude-diagrama-pronto",
+    "tema": "svgdiagram: skill e servidor MCP grátis que dão ao Claude Code mais de mil modelos de diagrama, desenhados no seu computador, sem chave de API",
+    "media_id": "18088105052394760"
   }
 ]

@@ -113,3 +113,5 @@
 - BLOQUEIO CONTINUA (2026-12-22 tarde): leituras do Windsor pausadas (plano Free, 2 contas do Instagram); get_data recusado de novo. Comentários AGENTE não foram lidos nem respondidos e seguidores.csv não foi atualizado. Post 68 publicou (sucesso no histórico de ações).
 - PUBLICADO (2026-12-23 manhã, 09:20, media 17935418469427431): videos/69-claude-procura-vaga.mp4 (Agente de vagas, github.com/arthcc/agente-de-vagas) — gerado e publicado na rotina
 - BLOQUEIO CONTINUA (2026-12-23 manhã): leituras do Windsor pausadas (plano Free, 2 contas do Instagram); get_data recusado de novo. Comentários AGENTE não foram lidos nem respondidos.
+- PUBLICADO (2026-12-23 tarde, 15:53, media 18088105052394760): videos/70-claude-diagrama-pronto.mp4 (svgdiagram, github.com/tonyzedginidze/svgdiagram) — gerado e publicado na rotina
+- BLOQUEIO CONTINUA (2026-12-23 tarde): leituras do Windsor pausadas (plano Free, 2 contas do Instagram); get_data recusado de novo. Comentários AGENTE não foram lidos nem respondidos e seguidores.csv não foi atualizado. Post 70 publicou normal (media 18088105052394760).
