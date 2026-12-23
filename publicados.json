@@ -416,5 +416,12 @@
     "tema": "Immersive Section: skill grátis que faz o Claude transformar uma imagem de referência e uma ideia falada do seu jeito numa seção de site em 3D que anda conforme a pessoa rola a página",
     "media_id": null,
     "nota": "create_video_post deu timeout (60s), mas o histórico de ações do Windsor mostra succeeded=true às 18:55:55 UTC; media_id não retornado"
+  },
+  {
+    "data": "2026-12-23",
+    "hora": "09:20",
+    "id": "69-claude-procura-vaga",
+    "tema": "Agente de vagas: skill grátis em português que faz o Claude procurar vagas que combinam com o seu currículo, se candidatar com informações verdadeiras e mandar um relatório no fim",
+    "media_id": "17935418469427431"
   }
 ]

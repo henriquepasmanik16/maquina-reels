@@ -111,3 +111,5 @@
 - BLOQUEIO CONTINUA (2026-12-22 manhã): leituras do Windsor pausadas (plano Free, 2 contas do Instagram); get_data recusado de novo. Comentários AGENTE não foram lidos nem respondidos. Post 67 publicou normal (media 18092393432311777).
 - PUBLICADO (2026-12-22 tarde, 15:55): videos/68-claude-site-3d-com-uma-foto.mp4 (Immersive Section, github.com/DanteboIz420/immersive-section-skill). O create_video_post deu timeout (60s), mas o get_action_history do Windsor registra sucesso às 18:55:55 UTC; o media_id não veio na resposta.
 - BLOQUEIO CONTINUA (2026-12-22 tarde): leituras do Windsor pausadas (plano Free, 2 contas do Instagram); get_data recusado de novo. Comentários AGENTE não foram lidos nem respondidos e seguidores.csv não foi atualizado. Post 68 publicou (sucesso no histórico de ações).
+- PUBLICADO (2026-12-23 manhã, 09:20, media 17935418469427431): videos/69-claude-procura-vaga.mp4 (Agente de vagas, github.com/arthcc/agente-de-vagas) — gerado e publicado na rotina
+- BLOQUEIO CONTINUA (2026-12-23 manhã): leituras do Windsor pausadas (plano Free, 2 contas do Instagram); get_data recusado de novo. Comentários AGENTE não foram lidos nem respondidos.
