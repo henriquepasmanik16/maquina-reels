@@ -437,5 +437,12 @@
     "id": "71-claude-faz-grafico-de-artigo",
     "tema": "Iris: 17 skills de código aberto que fazem o Claude Code transformar uma tabela de dados em figura científica, com código, figura em vetor, legenda, texto alternativo e checagem de cores para daltônicos",
     "media_id": "18119049986273286"
+  },
+  {
+    "data": "2026-12-24",
+    "hora": "15:53",
+    "id": "72-claude-explode-no-blender",
+    "tema": "Physika: motor de física grátis e de código aberto feito para agentes de IA, que deixa o Claude Code montar no Blender parede quebrando, água, pano e poeira, testando um trecho curto antes de entregar",
+    "media_id": "18175047853478532"
   }
 ]
