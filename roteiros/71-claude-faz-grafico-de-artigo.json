@@ -1,0 +1,101 @@
+{
+  "id": "71-claude-faz-grafico-de-artigo",
+  "titulo": "Iris: 17 skills de código aberto que fazem o Claude Code transformar uma tabela de dados em figura científica, conferir cores para daltônicos e montar o resumo gráfico do seu trabalho",
+  "fonte": "https://github.com/JLSteenwyk/iris",
+  "capa": {
+    "texto": "O Claude faz o gráfico",
+    "destaque": "do seu artigo"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Agora o Claude transforma a sua planilha em figura de artigo científico, de graça.",
+      "destaque": ["figura", "de graça"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "/iris",
+        "linhas": [
+          "> faz a figura com medidas.csv",
+          "  montando os painéis...",
+          "  figura.svg + legenda prontas"
+        ],
+        "hora": "agora",
+        "icone": "🔬"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Gráfico de pesquisa feito às pressas esconde os dados, usa cor que daltônico não enxerga e não cabe na largura da revista.",
+      "destaque": ["esconde os dados", "daltônico"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Gráfico às pressas",
+        "direita": "sem revisão",
+        "itens": [
+          "Esconde os dados",
+          "Cor que confunde",
+          "Não cabe na página"
+        ],
+        "riscar": false,
+        "icone": "😵"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Iris é um pacote de skills de código aberto para o Claude Code. Você manda a tabela e a pergunta, e ele monta a figura.",
+      "destaque": ["Iris", "código aberto"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "O que ele faz",
+        "direita": "Claude Code",
+        "selo": "✓ grátis",
+        "linhas": [["Figura a partir dos dados"], ["Desenho do experimento"], ["Resumo gráfico"], ["Cor para daltônicos"]],
+        "icone": "🧪"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "São dezessete skills, e ele devolve o código, a figura em vetor, a legenda e o texto alternativo. Cada exemplo vem com uma checagem que você repete.",
+      "destaque": ["dezessete skills", "checagem"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "O que você recebe",
+        "direita": "no README",
+        "itens": [
+          "Código da figura",
+          "Figura em vetor",
+          "Legenda e texto alternativo",
+          "Checagem que se repete"
+        ],
+        "riscar": false,
+        "icone": "✅"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "instalar o Iris",
+          "abrir no Claude Code",
+          "pedir a primeira figura"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
