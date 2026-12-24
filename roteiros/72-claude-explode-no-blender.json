@@ -1,0 +1,101 @@
+{
+  "id": "72-claude-explode-no-blender",
+  "titulo": "Physika: motor de física grátis e de código aberto feito para agentes de IA, que deixa o Claude Code montar no Blender cenas de parede quebrando, água, pano e poeira, e conferir a simulação antes de entregar",
+  "fonte": "https://github.com/voyager-so/physika",
+  "capa": {
+    "texto": "O Claude faz física",
+    "destaque": "no Blender"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Agora você descreve uma parede explodindo e o Claude monta a cena no Blender, de graça.",
+      "destaque": ["parede explodindo", "de graça"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "physika",
+        "linhas": [
+          "> quebra a parede de concreto",
+          "  calculando pedaços e poeira...",
+          "  cena salva, prévia pronta"
+        ],
+        "hora": "agora",
+        "icone": "💥"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Simulação de física no Blender é cheia de ajuste escondido, e um erro só aparece depois de esperar a cena inteira rodar.",
+      "destaque": ["ajuste escondido", "esperar"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Física na mão",
+        "direita": "Blender",
+        "itens": [
+          "Ajuste escondido",
+          "Erro só no final",
+          "Espera pra testar"
+        ],
+        "riscar": false,
+        "icone": "😵"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Physika é um motor de física de código aberto feito para agentes de IA. Você instala a skill e o Claude Code escreve a cena por você.",
+      "destaque": ["Physika", "código aberto"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "O que ele simula",
+        "direita": "Claude Code",
+        "selo": "✓ grátis",
+        "linhas": [["Parede que quebra"], ["Água e objetos boiando"], ["Pano e bandeira no vento"], ["Poeira e destroços"]],
+        "icone": "🧱"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Ele testa um trecho curto primeiro, tira fotos da cena pra conferir, e quando erra devolve o erro com a correção sugerida.",
+      "destaque": ["trecho curto", "correção sugerida"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Antes de entregar",
+        "direita": "no README",
+        "itens": [
+          "Teste curto primeiro",
+          "Fotos da cena pra conferir",
+          "Erro com a correção",
+          "Arquivo pronto pro Blender"
+        ],
+        "riscar": false,
+        "icone": "✅"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "instalar o Physika",
+          "ligar no Claude Code",
+          "pedir a primeira cena"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
