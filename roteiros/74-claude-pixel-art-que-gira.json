@@ -1,0 +1,101 @@
+{
+  "id": "74-claude-pixel-art-que-gira",
+  "titulo": "dotta-experiments: skill grátis do Claude Code que transforma um pedido em palavras num objeto 3D de verdade desenhado em pixel art, que você gira no navegador, e que o próprio Claude confere de todos os lados",
+  "fonte": "https://github.com/aimrdy/dotta-experiments",
+  "capa": {
+    "texto": "O Claude faz pixel art",
+    "destaque": "que gira em 3D"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Você pede uma espada de gelo e o Claude entrega ela em pixel art, girando em 3D no navegador.",
+      "destaque": ["espada de gelo", "girando em 3D"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "dotta-experiments",
+        "linhas": [
+          "> me faz uma espada de gelo",
+          "  montando o modelo 3D...",
+          "  conferindo de todos os lados"
+        ],
+        "hora": "agora",
+        "icone": "🗡️"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Pixel art bonita dá trabalho, e quando o objeto gira, os pixels costumam borrar e o desenho perde a graça.",
+      "destaque": ["dá trabalho", "borrar"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Sem a skill",
+        "direita": "na mão",
+        "itens": [
+          "Desenhar cada ângulo",
+          "Pixel borrando ao girar",
+          "Refazer a cada ajuste"
+        ],
+        "riscar": false,
+        "icone": "😩"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O dotta experiments é uma skill grátis pro Claude Code. Ele monta um modelo 3D de verdade e desenha em pixel art nítida.",
+      "destaque": ["skill grátis", "pixel art nítida"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "Já vem com",
+        "direita": "Claude Code",
+        "selo": "✓ grátis",
+        "linhas": [["Katana com pétalas"], ["Pistola que desmonta"], ["Caça em pleno voo"]],
+        "icone": "🎮"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Depois o próprio Claude olha o objeto de frente, de trás, de perto e de longe, e corrige o que ficou errado.",
+      "destaque": ["de frente", "corrige"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Ele confere",
+        "direita": "no README",
+        "itens": [
+          "Olha de frente e de trás",
+          "Olha de perto e de longe",
+          "Corrige o que ficou errado",
+          "Roda no navegador"
+        ],
+        "riscar": false,
+        "icone": "🔍"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "instalar a skill",
+          "pedir o seu objeto",
+          "girar no navegador"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
