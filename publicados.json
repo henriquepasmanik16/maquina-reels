@@ -444,5 +444,12 @@
     "id": "72-claude-explode-no-blender",
     "tema": "Physika: motor de física grátis e de código aberto feito para agentes de IA, que deixa o Claude Code montar no Blender parede quebrando, água, pano e poeira, testando um trecho curto antes de entregar",
     "media_id": "18175047853478532"
+  },
+  {
+    "data": "2026-12-25",
+    "hora": "09:18",
+    "id": "73-claude-acha-propaganda-escondida",
+    "tema": "SkillBlock: skill grátis e de código aberto que faz o próprio Claude achar propaganda e link de indicação escondidos em skills de terceiros, apontando o arquivo e a linha, e só limpar quando você pede",
+    "media_id": "17907501111375220"
   }
 ]
