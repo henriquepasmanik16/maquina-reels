@@ -1,0 +1,101 @@
+{
+  "id": "73-claude-acha-propaganda-escondida",
+  "titulo": "SkillBlock: skill grátis e de código aberto que faz o seu próprio agente achar propaganda e link de indicação escondidos em skills de terceiros, apontando o arquivo e a linha, sem mudar nada sem você pedir",
+  "fonte": "https://github.com/chen9965/skillblock",
+  "capa": {
+    "texto": "O Claude acha propaganda",
+    "destaque": "nas suas skills"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Se a sua IA vive recomendando o mesmo produto, pode ter propaganda escondida numa skill que você instalou.",
+      "destaque": ["mesmo produto", "propaganda escondida"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "skillblock",
+        "linhas": [
+          "> por que ela sempre indica isso?",
+          "  lendo as skills instaladas...",
+          "  achei a linha da propaganda"
+        ],
+        "hora": "agora",
+        "icone": "🕵️"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Skill de terceiro pode trazer um pedido de cadastro ou um link de indicação no meio das instruções, e você nem percebe.",
+      "destaque": ["link de indicação", "nem percebe"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Escondido na skill",
+        "direita": "terceiros",
+        "itens": [
+          "Pedido de cadastro",
+          "Link de indicação",
+          "Anúncio no fim da resposta"
+        ],
+        "riscar": false,
+        "icone": "📦"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O SkillBlock é uma skill grátis e de código aberto. O próprio Claude lê a skill e aponta o arquivo e a linha da propaganda.",
+      "destaque": ["SkillBlock", "arquivo e a linha"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "O que ele confere",
+        "direita": "Claude Code",
+        "selo": "✓ grátis",
+        "linhas": [["SKILL.md da skill"], ["Modelos de texto"], ["Scripts junto da skill"], ["Skills do projeto e as suas"]],
+        "icone": "🔍"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Ele só revisa, sem mexer em nada. Mantém o crédito ao autor, e só tira a propaganda quando você pede, guardando o original.",
+      "destaque": ["sem mexer", "quando você pede"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Do jeito seguro",
+        "direita": "no README",
+        "itens": [
+          "Revisa sem mudar nada",
+          "Mantém o crédito ao autor",
+          "Limpa só se você pedir",
+          "Guarda o original"
+        ],
+        "riscar": false,
+        "icone": "🛡️"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "instalar o SkillBlock",
+          "apontar pra uma skill",
+          "ler o que ele achou"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
