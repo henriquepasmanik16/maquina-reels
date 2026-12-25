@@ -451,5 +451,12 @@
     "id": "73-claude-acha-propaganda-escondida",
     "tema": "SkillBlock: skill grátis e de código aberto que faz o próprio Claude achar propaganda e link de indicação escondidos em skills de terceiros, apontando o arquivo e a linha, e só limpar quando você pede",
     "media_id": "17907501111375220"
+  },
+  {
+    "data": "2026-12-25",
+    "hora": "15:55",
+    "id": "74-claude-pixel-art-que-gira",
+    "tema": "dotta-experiments: skill grátis do Claude Code que transforma um pedido em palavras num objeto 3D de verdade desenhado em pixel art, que gira no navegador, e que o próprio Claude confere de todos os lados",
+    "media_id": "18123155102108453"
   }
 ]
