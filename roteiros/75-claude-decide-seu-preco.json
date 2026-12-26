@@ -1,0 +1,101 @@
+{
+  "id": "75-claude-decide-seu-preco",
+  "titulo": "Paywall Expert: skill grátis do Claude Code que olha o teste de preço do seu app de assinatura e diz se é pra manter, esperar ou voltar atrás, com a conta feita por um script e não de cabeça",
+  "fonte": "https://github.com/adaptyteam/paywall-expert",
+  "capa": {
+    "texto": "O Claude decide o preço",
+    "destaque": "do seu app"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Você subiu o preço do seu app e não sabe se foi boa ideia? O Claude te dá o veredito.",
+      "destaque": ["subiu o preço", "veredito"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "paywall-expert",
+        "linhas": [
+          "> /paywall-expert test",
+          "  comparando preço antigo e novo...",
+          "  veredito: manter, esperar ou voltar"
+        ],
+        "hora": "agora",
+        "icone": "💳"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Olhando só quantas pessoas compraram, você pode jogar fora um preço que dá mais dinheiro, ou trocar cedo demais.",
+      "destaque": ["jogar fora", "cedo demais"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "No chute",
+        "direita": "sem a skill",
+        "itens": [
+          "Olhar só quem comprou",
+          "Decidir com pouca gente",
+          "Testar a mesma ideia de novo"
+        ],
+        "riscar": false,
+        "icone": "🤷"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Paywall Expert é uma skill grátis pro Claude Code. Ela olha a receita por usuário, e a conta sai de um script, não da cabeça da IA.",
+      "destaque": ["skill grátis", "receita por usuário"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "O veredito",
+        "direita": "Claude Code",
+        "selo": "✓ grátis",
+        "linhas": [["Manter o preço novo"], ["Esperar mais gente"], ["Voltar atrás"]],
+        "icone": "⚖️"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Ela também dá nota pro print da sua tela de assinatura, sugere um texto novo e avisa o que pode ser recusado na App Store.",
+      "destaque": ["nota", "App Store"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Também faz",
+        "direita": "no README",
+        "itens": [
+          "Nota pra sua tela de assinatura",
+          "Texto novo pra oferta",
+          "Riscos na revisão da Apple",
+          "Histórico das decisões"
+        ],
+        "riscar": false,
+        "icone": "📱"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "instalar a skill",
+          "mandar seu teste",
+          "ler o veredito"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
