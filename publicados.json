@@ -465,5 +465,12 @@
     "id": "75-claude-decide-seu-preco",
     "tema": "Paywall Expert: skill grátis do Claude Code que olha o teste de preço do seu app de assinatura e diz se é pra manter, esperar ou voltar atrás, com a conta feita por um script e não de cabeça",
     "media_id": "17918901135569012"
+  },
+  {
+    "data": "2026-12-26",
+    "hora": "15:54",
+    "id": "76-claude-navega-num-arquivo",
+    "tema": "Blood Browser: navegador grátis e de código aberto feito de um arquivo só, sem Chrome dentro, que vira servidor MCP pro Claude Code abrir sites, tirar print, salvar PDF e puxar o texto limpo das páginas",
+    "media_id": "18120142226612014"
   }
 ]
