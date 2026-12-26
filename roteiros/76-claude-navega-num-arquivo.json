@@ -1,0 +1,101 @@
+{
+  "id": "76-claude-navega-num-arquivo",
+  "titulo": "Blood Browser: navegador grátis e de código aberto feito de um arquivo só, sem Chrome dentro, que vira servidor MCP pro Claude Code abrir sites, tirar print, salvar PDF e puxar o texto limpo das páginas",
+  "fonte": "https://github.com/context-dot-dev/blood-browser",
+  "capa": {
+    "texto": "O Claude ganhou um navegador",
+    "destaque": "de um arquivo só"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Claude Code agora navega na internet com um navegador inteiro que cabe num arquivo só.",
+      "destaque": ["navega", "arquivo só"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "blood-browser",
+        "linhas": [
+          "> claude mcp add blood-browser",
+          "  navegador conectado ao Claude",
+          "  abrindo a página..."
+        ],
+        "hora": "agora",
+        "icone": "🌐"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Pra um agente ler sites, normalmente você instala o Chrome, drivers e mais um monte de coisa, e o computador pesa.",
+      "destaque": ["Chrome", "pesa"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Do jeito antigo",
+        "direita": "sem ele",
+        "itens": [
+          "Baixar o Chrome",
+          "Instalar drivers",
+          "Máquina lenta"
+        ],
+        "riscar": false,
+        "icone": "🐢"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Blood Browser é grátis e de código aberto. Foi escrito do zero, sem Chrome dentro, e já vem com servidor MCP pro Claude usar sozinho.",
+      "destaque": ["grátis", "servidor MCP"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "O que vem nele",
+        "direita": "código aberto",
+        "selo": "✓ grátis",
+        "linhas": [["Um arquivo só"], ["Sem Chrome dentro"], ["MCP pro Claude Code"]],
+        "icone": "📦"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Ele roda o JavaScript da página, entrega o texto limpo, lista os links, tira print e salva em PDF.",
+      "destaque": ["texto limpo", "PDF"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "O Claude pede",
+        "direita": "no README",
+        "itens": [
+          "Texto limpo da página",
+          "Lista de links",
+          "Print da página inteira",
+          "Página salva em PDF"
+        ],
+        "riscar": false,
+        "icone": "📸"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "instalar o navegador",
+          "ligar no Claude Code",
+          "pedir a primeira página"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
