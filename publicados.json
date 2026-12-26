@@ -458,5 +458,12 @@
     "id": "74-claude-pixel-art-que-gira",
     "tema": "dotta-experiments: skill grátis do Claude Code que transforma um pedido em palavras num objeto 3D de verdade desenhado em pixel art, que gira no navegador, e que o próprio Claude confere de todos os lados",
     "media_id": "18123155102108453"
+  },
+  {
+    "data": "2026-12-26",
+    "hora": "09:17",
+    "id": "75-claude-decide-seu-preco",
+    "tema": "Paywall Expert: skill grátis do Claude Code que olha o teste de preço do seu app de assinatura e diz se é pra manter, esperar ou voltar atrás, com a conta feita por um script e não de cabeça",
+    "media_id": "17918901135569012"
   }
 ]

@@ -123,3 +123,5 @@
 - BLOQUEIO CONTINUA (2026-12-25 manhã): leituras do Windsor pausadas (plano Free, 2 contas do Instagram); get_data recusado de novo. Comentários AGENTE não foram lidos nem respondidos. Post 73 publicou normal (media 17907501111375220).
 - PUBLICADO (2026-12-25 tarde, 15:55, media 18123155102108453): videos/74-claude-pixel-art-que-gira.mp4 (dotta-experiments, github.com/aimrdy/dotta-experiments) — gerado e publicado na rotina
 - BLOQUEIO CONTINUA (2026-12-25 tarde): leituras do Windsor pausadas (plano Free, 2 contas do Instagram); get_data recusado de novo. Comentários AGENTE não foram lidos nem respondidos e seguidores.csv não foi atualizado. Post 74 publicou normal (media 18123155102108453).
+- PUBLICADO (2026-12-26 manhã, 09:17, media 17918901135569012): videos/75-claude-decide-seu-preco.mp4 (Paywall Expert, github.com/adaptyteam/paywall-expert) — gerado e publicado na rotina
+- BLOQUEIO CONTINUA (2026-12-26 manhã): leituras do Windsor pausadas (plano Free, 2 contas do Instagram); get_data recusado de novo. Comentários AGENTE não foram lidos nem respondidos. Post 75 publicou normal (media 17918901135569012).
