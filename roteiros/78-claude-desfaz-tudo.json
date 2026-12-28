@@ -1,0 +1,101 @@
+{
+  "id": "78-claude-desfaz-tudo",
+  "titulo": "Bungee: agente de computador grátis e de código aberto pro Mac e Linux que clica e digita nos seus apps, anota cada passo antes e desfaz o trabalho inteiro com um botão; o Claude Code também usa seus apps por ele",
+  "fonte": "https://github.com/sherwinvishesh/bungee",
+  "capa": {
+    "texto": "O agente que mexe no Mac",
+    "destaque": "e desfaz tudo"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Você fala o que quer, um agente faz no seu computador, e se der errado, um botão desfaz tudo.",
+      "destaque": ["fala", "desfaz tudo"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "Bungee",
+        "linhas": [
+          "> renomeia essas fotos",
+          "  na ordem em que foram tiradas",
+          "  anotando cada passo..."
+        ],
+        "hora": "agora",
+        "icone": "🪢"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O medo de deixar a IA mexer nos seus apps é ela clicar errado e você não conseguir voltar.",
+      "destaque": ["clicar errado", "voltar"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "O medo de sempre",
+        "direita": "sem volta",
+        "itens": [
+          "Clicou no lugar errado",
+          "Renomeou o arquivo errado",
+          "Não tem como desfazer"
+        ],
+        "riscar": false,
+        "icone": "😬"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Bungee é grátis e de código aberto, pro Mac e pro Linux. Antes de cada passo ele anota como estava, e o snap back desfaz o passo ou o trabalho inteiro.",
+      "destaque": ["grátis", "snap back"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "Como ele trabalha",
+        "direita": "código aberto",
+        "selo": "✓ grátis",
+        "linhas": [["Lê a janela aberta"], ["Anota cada passo antes"], ["Desfaz com o snap back"]],
+        "icone": "⏪"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Pra enviar, pagar ou apagar de vez, ele sempre te pergunta antes. E o Claude Code consegue usar os seus apps através dele.",
+      "destaque": ["sempre te pergunta", "Claude Code"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Está no README",
+        "direita": "no GitHub",
+        "itens": [
+          "Pergunta antes de enviar",
+          "Pergunta antes de pagar",
+          "Nunca digita sua senha",
+          "Funciona com o Claude Code"
+        ],
+        "riscar": false,
+        "icone": "🛡️"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "instalar o Bungee",
+          "ligar as permissões",
+          "conectar no Claude Code"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
