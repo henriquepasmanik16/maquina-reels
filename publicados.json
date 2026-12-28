@@ -479,5 +479,12 @@
     "id": "77-claude-video-de-lancamento",
     "tema": "viral-hook-launch: skill grátis que faz o Claude Code transformar o link do seu site num vídeo de lançamento de 7 segundos, usando o logo, a cor, as fontes e as telas do próprio site",
     "media_id": "18168793444497125"
+  },
+  {
+    "data": "2026-12-28",
+    "hora": "15:54",
+    "id": "78-claude-desfaz-tudo",
+    "tema": "Bungee: agente de computador grátis e de código aberto pro Mac e Linux que clica e digita nos seus apps, anota cada passo antes e desfaz o trabalho inteiro com o snap back; o Claude Code também usa seus apps por ele",
+    "media_id": "18137500072683191"
   }
 ]
