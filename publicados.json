@@ -14,7 +14,7 @@
   },
   {
     "data": "2026-11-13",
-    "hora": "09:20",
+    "hora": "09:18",
     "id": "03-slack-com-agentes",
     "tema": "agentes.chat: um Slack onde agentes de IA trabalham com o time",
     "media_id": "17920519074496219"
@@ -84,7 +84,7 @@
   },
   {
     "data": "2026-11-20",
-    "hora": "09:20",
+    "hora": "09:18",
     "id": "13-claude-vira-designer",
     "tema": "craft: o Claude desenha telas como um designer de verdade",
     "media_id": "18129036049923386"
@@ -419,7 +419,7 @@
   },
   {
     "data": "2026-12-23",
-    "hora": "09:20",
+    "hora": "09:18",
     "id": "69-claude-procura-vaga",
     "tema": "Agente de vagas: skill grátis em português que faz o Claude procurar vagas que combinam com o seu currículo, se candidatar com informações verdadeiras e mandar um relatório no fim",
     "media_id": "17935418469427431"
@@ -472,5 +472,12 @@
     "id": "76-claude-navega-num-arquivo",
     "tema": "Blood Browser: navegador grátis e de código aberto feito de um arquivo só, sem Chrome dentro, que vira servidor MCP pro Claude Code abrir sites, tirar print, salvar PDF e puxar o texto limpo das páginas",
     "media_id": "18120142226612014"
+  },
+  {
+    "data": "2026-12-28",
+    "hora": "09:18",
+    "id": "77-claude-video-de-lancamento",
+    "tema": "viral-hook-launch: skill grátis que faz o Claude Code transformar o link do seu site num vídeo de lançamento de 7 segundos, usando o logo, a cor, as fontes e as telas do próprio site",
+    "media_id": "18168793444497125"
   }
 ]
