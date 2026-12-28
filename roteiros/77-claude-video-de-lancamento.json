@@ -1,0 +1,101 @@
+{
+  "id": "77-claude-video-de-lancamento",
+  "titulo": "viral-hook-launch: skill grátis que faz o Claude Code transformar o link do seu site num vídeo de lançamento de 7 segundos, usando o logo, a cor, as fontes e as telas do próprio site",
+  "fonte": "https://github.com/atharvamhaske/viral-hook-launch",
+  "capa": {
+    "texto": "O Claude faz o vídeo",
+    "destaque": "de lançamento do seu site"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Você manda só o link do seu site e o Claude Code devolve um vídeo de lançamento pronto.",
+      "destaque": ["link", "vídeo de lançamento"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "viral-hook-launch",
+        "linhas": [
+          "> faz um vídeo de lançamento",
+          "  pro link do meu site",
+          "  lendo a marca..."
+        ],
+        "hora": "agora",
+        "icone": "🎬"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Pra anunciar um produto você precisa de um vídeo curto, mas montar cena por cena com logo, cor e fonte toma o dia inteiro.",
+      "destaque": ["cena por cena", "dia inteiro"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Do jeito antigo",
+        "direita": "na mão",
+        "itens": [
+          "Recortar o logo",
+          "Achar a cor e a fonte",
+          "Editar cena por cena"
+        ],
+        "riscar": false,
+        "icone": "⏳"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O viral hook launch é uma skill grátis. Ela lê do seu site o nome, o logo, a cor, as fontes e as telas, e escreve o texto com as suas próprias frases.",
+      "destaque": ["grátis", "seu site"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "O que ela lê do site",
+        "direita": "código aberto",
+        "selo": "✓ grátis",
+        "linhas": [["Nome e logo"], ["Cor e fontes"], ["Telas no celular e no notebook"]],
+        "icone": "🎨"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O logo fica no centro, as cenas cortam rápido em volta até o nome aparecer, e o Claude confere cada cena antes de entregar o arquivo.",
+      "destaque": ["confere cada cena"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "O Claude entrega",
+        "direita": "no README",
+        "itens": [
+          "Logo no centro",
+          "Cortes rápidos em volta",
+          "Cada cena conferida",
+          "Vídeo pronto em MP4"
+        ],
+        "riscar": false,
+        "icone": "✅"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "instalar a skill",
+          "mandar o link do site",
+          "pegar o vídeo pronto"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
