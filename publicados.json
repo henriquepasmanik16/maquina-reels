@@ -493,5 +493,12 @@
     "id": "79-claude-ganha-um-mascote",
     "tema": "busy-clawd: plugin grátis feito por fã que coloca um bonequinho em cima da caixa de mensagem do Claude Code, encenando o que o Claude faz (comando, edição, leitura, internet), com uma mini pra cada subagente e cochilo quando fica parado",
     "media_id": "18130975906969718"
+  },
+  {
+    "data": "2026-12-29",
+    "hora": "15:56",
+    "id": "80-claude-site-que-voce-entra",
+    "tema": "Walk-In Skill: skill grátis e de código aberto que faz o Claude Code montar um site em que o cliente entra no seu negócio rolando a página, planejado parada por parada, com o seu vídeo ou imagens provisórias, e sete sites prontos pra copiar",
+    "media_id": "18117729713525607"
   }
 ]
