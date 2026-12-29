@@ -131,3 +131,5 @@
 - BLOQUEIO CONTINUA (2026-12-28 manhã): leituras do Windsor pausadas (plano Free, 2 contas do Instagram); get_data recusado de novo. Comentários AGENTE não foram lidos nem respondidos. Post 77 publicou normal (media 18168793444497125).
 - PUBLICADO (2026-12-28 tarde, 15:54, media 18137500072683191): videos/78-claude-desfaz-tudo.mp4 (Bungee, github.com/sherwinvishesh/bungee) — gerado e publicado na rotina
 - BLOQUEIO CONTINUA (2026-12-28 tarde): leituras do Windsor pausadas (plano Free, 2 contas do Instagram); get_data recusado de novo. Comentários AGENTE não foram lidos nem respondidos e seguidores.csv não foi atualizado. Post 78 publicou normal (media 18137500072683191).
+- PUBLICADO (2026-12-29 manhã, 09:20, media 18130975906969718): videos/79-claude-ganha-um-mascote.mp4 (busy-clawd, github.com/samyin999/busy-clawd) — gerado e publicado na rotina
+- BLOQUEIO CONTINUA (2026-12-29 manhã): leituras do Windsor pausadas (plano Free, 2 contas do Instagram); get_data recusado de novo. Comentários AGENTE não foram lidos nem respondidos. Post 79 publicou normal (media 18130975906969718).

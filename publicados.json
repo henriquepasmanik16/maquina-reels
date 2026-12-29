@@ -486,5 +486,12 @@
     "id": "78-claude-desfaz-tudo",
     "tema": "Bungee: agente de computador grátis e de código aberto pro Mac e Linux que clica e digita nos seus apps, anota cada passo antes e desfaz o trabalho inteiro com o snap back; o Claude Code também usa seus apps por ele",
     "media_id": "18137500072683191"
+  },
+  {
+    "data": "2026-12-29",
+    "hora": "09:20",
+    "id": "79-claude-ganha-um-mascote",
+    "tema": "busy-clawd: plugin grátis feito por fã que coloca um bonequinho em cima da caixa de mensagem do Claude Code, encenando o que o Claude faz (comando, edição, leitura, internet), com uma mini pra cada subagente e cochilo quando fica parado",
+    "media_id": "18130975906969718"
   }
 ]
