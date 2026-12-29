@@ -1,0 +1,101 @@
+{
+  "id": "80-claude-site-que-voce-entra",
+  "titulo": "Walk-In Skill: skill grátis e de código aberto que faz o Claude Code montar um site em que o cliente entra no seu negócio rolando a página, da rua até o balcão, usando o seu vídeo ou imagens provisórias",
+  "fonte": "https://github.com/Motionsites-AI/walk-in-skill",
+  "capa": {
+    "texto": "O Claude agora faz um site",
+    "destaque": "que você entra"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Claude agora monta um site em que o cliente entra na sua loja só rolando a página.",
+      "destaque": ["entra", "rolando"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "Claude Code",
+        "linhas": [
+          "> faz um site da minha barbearia",
+          "  planejando o caminho...",
+          "  da rua até a cadeira"
+        ],
+        "hora": "agora",
+        "icone": "🚪"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Site de negócio pequeno costuma ser igual: umas fotos soltas que a pessoa passa direto sem prestar atenção.",
+      "destaque": ["fotos soltas", "passa direto"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Site de sempre",
+        "direita": "sem graça",
+        "itens": [
+          "Foto da fachada",
+          "Foto do balcão",
+          "Botão de contato no fim"
+        ],
+        "riscar": true,
+        "icone": "😴"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "A Walk In Skill é grátis e de código aberto. Você pede um site pro seu café, academia ou salão, e o Claude planeja o caminho, parada por parada.",
+      "destaque": ["grátis", "parada por parada"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "O que a skill faz",
+        "direita": "código aberto",
+        "selo": "✓ grátis",
+        "linhas": [["Escolhe o tipo de caminho"], ["Planeja cada parada"], ["Monta e confere o site"]],
+        "icone": "🗺️"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Ele usa o seu vídeo de entrada, diz quais imagens você precisa gravar, ou já monta com imagens provisórias. E vem com sete sites prontos pra copiar.",
+      "destaque": ["seu vídeo", "sete sites prontos"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Está no README",
+        "direita": "no GitHub",
+        "itens": [
+          "Usa o seu vídeo da loja",
+          "Ou imagens provisórias",
+          "Padaria, academia, barbearia",
+          "Funciona no Claude Code e no app"
+        ],
+        "riscar": false,
+        "icone": "🎬"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo pra instalar.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "instalar a skill",
+          "pedir o site do seu negócio",
+          "trocar pelo seu vídeo"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
