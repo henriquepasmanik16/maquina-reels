@@ -1,0 +1,101 @@
+{
+  "id": "79-claude-ganha-um-mascote",
+  "titulo": "busy-clawd: plugin grátis feito por fã que coloca um bonequinho em cima da caixa de mensagem do Claude Code, encenando o que o Claude está fazendo: rodando comando, editando arquivo, lendo, navegando ou dormindo quando você não usa",
+  "fonte": "https://github.com/samyin999/busy-clawd",
+  "capa": {
+    "texto": "O Claude Code agora ganhou",
+    "destaque": "um mascote"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Agora dá pra ver o Claude Code trabalhando, com um bonequinho que encena cada coisa que ele faz.",
+      "destaque": ["ver", "bonequinho"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "Claude Code",
+        "linhas": [
+          "> arruma o bug do login",
+          "  editando arquivo...",
+          "  o bonequinho digita junto"
+        ],
+        "hora": "agora",
+        "icone": "🦀"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Quando você deixa o Claude rodando, fica olhando um monte de texto sem saber direito o que ele está fazendo.",
+      "destaque": ["monte de texto", "sem saber"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Olhando o terminal",
+        "direita": "e agora?",
+        "itens": [
+          "Está pensando ou travou?",
+          "Está lendo ou editando?",
+          "Os ajudantes terminaram?"
+        ],
+        "riscar": false,
+        "icone": "🤔"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O busy clawd é um plugin grátis, feito por um fã. Ele fica em cima da caixa de mensagem e encena o que o Claude faz: comando, edição, leitura e internet.",
+      "destaque": ["plugin grátis", "encena"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "O que ele mostra",
+        "direita": "feito por fã",
+        "selo": "✓ grátis",
+        "linhas": [["Rodando um comando"], ["Editando um arquivo"], ["Navegando na internet"]],
+        "icone": "🎭"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Cada subagente ganha uma miniatura, e quando você para de usar, ele tira um cochilo. Funciona no terminal e no app.",
+      "destaque": ["miniatura", "cochilo"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Está no README",
+        "direita": "no GitHub",
+        "itens": [
+          "Uma mini pra cada subagente",
+          "Dorme quando fica parado",
+          "Acena quando você clica",
+          "No terminal e no app"
+        ],
+        "riscar": false,
+        "icone": "😴"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo pra instalar.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "adicionar o plugin",
+          "reiniciar o Claude",
+          "ver ele trabalhando"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
