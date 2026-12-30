@@ -1,0 +1,124 @@
+{
+  "id": "81-claude-abre-qualquer-maquina",
+  "titulo": "illustrate: skill grátis e de código aberto em que você diz o nome de uma máquina e o Claude Code monta uma página que explica como ela funciona, com um desenho que roda, abre por dentro e gira, e cada fato com a fonte",
+  "fonte": "https://github.com/boraiks/illustrate",
+  "capa": {
+    "texto": "O Claude agora abre",
+    "destaque": "qualquer máquina"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Agora você fala o nome de uma máquina, e o Claude abre ela por dentro pra você ver.",
+      "destaque": [
+        "abre ela por dentro"
+      ],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "Claude Code",
+        "linhas": [
+          "> /illustrate um motor a gasolina",
+          "  separando as peças...",
+          "  montando o corte"
+        ],
+        "hora": "agora",
+        "icone": "⚙️"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Entender um motor costuma ser um texto enorme ou um desenho parado.",
+      "destaque": [
+        "texto enorme",
+        "desenho parado"
+      ],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Como a gente aprende",
+        "direita": "difícil",
+        "itens": [
+          "Texto enorme",
+          "Desenho parado",
+          "Sem saber de onde veio"
+        ],
+        "riscar": true,
+        "icone": "📚"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "A skill illustrate é grátis e de código aberto. Você pede um motor ou uma furadeira, e o Claude monta uma página com o desenho que roda, abre e gira.",
+      "destaque": [
+        "grátis",
+        "abre e gira"
+      ],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "O que a página faz",
+        "direita": "código aberto",
+        "selo": "✓ grátis",
+        "linhas": [
+          [
+            "Mostra cada passo rodando"
+          ],
+          [
+            "Corta a máquina ao meio"
+          ],
+          [
+            "Gira pra ver de todo lado"
+          ]
+        ],
+        "icone": "🔧"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Cada fato vem com a fonte, e sai um arquivo só, que funciona sem internet. Dá pra pedir em português.",
+      "destaque": [
+        "a fonte",
+        "sem internet"
+      ],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Está no README",
+        "direita": "no GitHub",
+        "itens": [
+          "Cada fato com a fonte",
+          "Um arquivo que abre offline",
+          "Pede em português",
+          "Testado no Claude Code"
+        ],
+        "riscar": false,
+        "icone": "🔍"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo pra instalar.",
+      "destaque": [
+        "AGENTE"
+      ],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "instalar a skill",
+          "pedir a sua máquina",
+          "abrir a página"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
