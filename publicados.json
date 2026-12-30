@@ -507,5 +507,12 @@
     "id": "81-claude-abre-qualquer-maquina",
     "tema": "illustrate: skill grátis e de código aberto em que você diz o nome de uma máquina e o Claude Code monta uma página que explica como ela funciona, com um desenho que roda, abre por dentro e gira, e cada fato com a fonte",
     "media_id": "18112241686986337"
+  },
+  {
+    "data": "2026-12-30",
+    "hora": "15:58",
+    "id": "82-claude-assiste-seu-video",
+    "tema": "Claudus: app grátis e de código aberto que dá uma janela pro Claude Code no Mac, Windows e Linux e deixa você mostrar um vídeo do bug, lendo o vídeo no seu computador e mandando só as fotos dos momentos que mudam e o texto do que você falou",
+    "media_id": "17929294452451136"
   }
 ]
