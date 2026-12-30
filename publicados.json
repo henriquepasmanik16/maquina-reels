@@ -500,5 +500,12 @@
     "id": "80-claude-site-que-voce-entra",
     "tema": "Walk-In Skill: skill grátis e de código aberto que faz o Claude Code montar um site em que o cliente entra no seu negócio rolando a página, planejado parada por parada, com o seu vídeo ou imagens provisórias, e sete sites prontos pra copiar",
     "media_id": "18117729713525607"
+  },
+  {
+    "data": "2026-12-30",
+    "hora": "09:19",
+    "id": "81-claude-abre-qualquer-maquina",
+    "tema": "illustrate: skill grátis e de código aberto em que você diz o nome de uma máquina e o Claude Code monta uma página que explica como ela funciona, com um desenho que roda, abre por dentro e gira, e cada fato com a fonte",
+    "media_id": "18112241686986337"
   }
 ]
