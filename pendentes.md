@@ -139,3 +139,5 @@
 - BLOQUEIO CONTINUA (2026-12-30 manhã): leituras do Windsor pausadas (plano Free, 2 contas do Instagram); get_data recusado de novo. Comentários AGENTE não foram lidos nem respondidos. Post 81 publicou normal (media 18112241686986337).
 - PUBLICADO (2026-12-30 tarde, 15:58, media 17929294452451136): videos/82-claude-assiste-seu-video.mp4 (Claudus, github.com/HHAKOBIAN/claudus) — gerado e publicado na rotina
 - BLOQUEIO CONTINUA (2026-12-30 tarde): leituras do Windsor pausadas (plano Free, 2 contas do Instagram); get_data recusado de novo. Comentários AGENTE não foram lidos nem respondidos e seguidores.csv não foi atualizado. Post 82 publicou normal (media 17929294452451136).
+- PUBLICADO (2026-12-31 manhã, 09:16, media 18122795678007623): videos/83-claude-escreve-seus-botoes.mp4 (better-microcopy, github.com/rileycx/better-microcopy) — gerado e publicado na rotina
+- BLOQUEIO CONTINUA (2026-12-31 manhã): leituras do Windsor pausadas (plano Free, 2 contas do Instagram); get_data recusado de novo. Comentários AGENTE não foram lidos nem respondidos. Post 83 publicou normal (media 18122795678007623).
