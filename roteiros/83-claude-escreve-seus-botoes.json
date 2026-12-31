@@ -1,0 +1,105 @@
+{
+  "id": "83-claude-escreve-seus-botoes",
+  "titulo": "better-microcopy: skill grátis e de código aberto, de um arquivo só, que faz o Claude Code reescrever os textos de botões, avisos e mensagens de erro do seu app, conferindo no código o que cada botão faz e perguntando quando falta um dado",
+  "fonte": "https://github.com/rileycx/better-microcopy",
+  "capa": {
+    "texto": "O Claude agora escreve",
+    "destaque": "os botões do app"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Claude Code agora reescreve os botões e avisos do seu app, olhando o que cada botão faz de verdade.",
+      "destaque": ["botões e avisos", "de verdade"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "better-microcopy",
+        "linhas": [
+          "> revisa o aviso de exportar",
+          "  lendo o código do botão...",
+          "  \"OK\" vira \"Exportar clientes\""
+        ],
+        "hora": "agora",
+        "icone": "🔘"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O problema é que a IA enche a tela de texto. E o botão diz só OK, sem dizer o que vai acontecer.",
+      "destaque": ["enche a tela", "só OK"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Aviso confuso",
+        "direita": "comum",
+        "itens": [
+          "Parágrafo explicando o óbvio",
+          "Botão que só diz OK",
+          "Erro sem dizer o que fazer"
+        ],
+        "riscar": true,
+        "icone": "😵"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O better-microcopy é uma skill grátis, de um arquivo só. Ela corta o texto que sobra e mantém o que a pessoa precisa pra decidir.",
+      "destaque": ["grátis", "pra decidir"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "O que a skill faz",
+        "direita": "código aberto",
+        "selo": "✓ grátis",
+        "linhas": [
+          ["Escreve o botão primeiro"],
+          ["Corta o texto que sobra"],
+          ["Mantém o que muda a decisão"]
+        ],
+        "icone": "✂️"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Ela manda o Claude conferir no código o que o botão faz. E se faltar um dado, ele pergunta em vez de inventar.",
+      "destaque": ["conferir no código", "pergunta em vez de inventar"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Está no README",
+        "direita": "no GitHub",
+        "itens": [
+          "Confere o código do botão",
+          "Pergunta quando falta dado",
+          "Não mexe no texto que já é bom",
+          "Um arquivo só"
+        ],
+        "riscar": false,
+        "icone": "🔍"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo pra instalar.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "instalar a skill",
+          "abrir seu projeto",
+          "pedir a revisão da tela"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
