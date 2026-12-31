@@ -521,5 +521,12 @@
     "id": "83-claude-escreve-seus-botoes",
     "tema": "better-microcopy: skill grátis e de código aberto, de um arquivo só, que faz o Claude Code reescrever os textos de botões, avisos e mensagens de erro do seu app, conferindo no código o que cada botão faz e perguntando quando falta um dado",
     "media_id": "18122795678007623"
+  },
+  {
+    "data": "2026-12-31",
+    "hora": "15:58",
+    "id": "84-claude-acha-sua-familia",
+    "tema": "Genealogia Brasil: kit grátis e de código aberto em que você manda o link no Claude e ele pesquisa a história da sua família no Brasil, lê a foto de certidões antigas, separa o que está provado do que é só memória e prepara as perguntas pro parente mais velho",
+    "media_id": "18075668906507888"
   }
 ]
