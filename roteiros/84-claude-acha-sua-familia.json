@@ -1,0 +1,105 @@
+{
+  "id": "84-claude-acha-sua-familia",
+  "titulo": "Genealogia Brasil: kit grátis e de código aberto em que você manda o link no Claude e ele pesquisa a história da sua família no Brasil, lê a foto de certidões antigas, separa o que está provado do que é só memória e prepara as perguntas pro parente mais velho",
+  "fonte": "https://github.com/jotage0410/genealogia-brasil",
+  "capa": {
+    "texto": "O Claude agora acha",
+    "destaque": "a sua família"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Você sabe quem eram os pais da sua bisavó? Agora o Claude vai atrás disso com você.",
+      "destaque": ["pais da sua bisavó", "o Claude"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "genealogia-brasil",
+        "linhas": [
+          "> comece a pesquisa da minha família",
+          "  quais papéis você tem em casa?",
+          "  quem eram seus quatro avós?"
+        ],
+        "hora": "agora",
+        "icone": "🌳"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O problema é que a história fica perdida em papel velho, letra difícil e lembrança solta da família.",
+      "destaque": ["papel velho", "lembrança solta"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Onde a história some",
+        "direita": "comum",
+        "itens": [
+          "Certidão com letra difícil",
+          "Nome que mudou no caminho",
+          "Lembrança sem prova"
+        ],
+        "riscar": true,
+        "icone": "📜"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Genealogia Brasil é um kit grátis. Você manda o link no Claude, conta o que lembra e manda a foto dos documentos.",
+      "destaque": ["grátis", "manda o link"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "Como começa",
+        "direita": "código aberto",
+        "selo": "✓ grátis",
+        "linhas": [
+          ["Manda o link no Claude"],
+          ["Conta o que lembra"],
+          ["Manda a foto do papel"]
+        ],
+        "icone": "🔗"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Ele lê o papel antigo, separa o que está provado do que é só memória e prepara as perguntas pro mais velho da família.",
+      "destaque": ["provado", "mais velho da família"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Está no README",
+        "direita": "no GitHub",
+        "itens": [
+          "Lê a foto da certidão",
+          "Marca o que tem prova",
+          "Perguntas pro parente mais velho",
+          "Monta a árvore da família"
+        ],
+        "riscar": false,
+        "icone": "🔍"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo pra começar.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "mandar o link no Claude",
+          "responder as perguntas",
+          "mandar a foto de um papel"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
