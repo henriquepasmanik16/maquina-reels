@@ -1,0 +1,106 @@
+{
+  "id": "86-claude-tira-seus-dados",
+  "titulo": "Data Broker Opt-Out: skill grátis e de código aberto pro Claude Desktop que procura os sites que mostram seus dados pessoais, escreve o pedido de remoção de cada um e envia pelo Chrome e pelo e-mail depois que você aprova",
+  "fonte": "https://github.com/ghostayame/data-broker-opt-out-skill",
+  "capa": {
+    "texto": "O Claude agora tira",
+    "destaque": "seus dados da internet"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Claude agora procura quem está mostrando seus dados na internet e pede pra tirar.",
+      "destaque": ["seus dados", "pede pra tirar"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "data-broker-opt-out",
+        "linhas": [
+          "> Acha e remove meus dados.",
+          "  procurando sites...",
+          "  escrevendo os pedidos"
+        ],
+        "hora": "agora",
+        "icone": "🕵️"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Tem site que junta seu nome, sua cidade e seu contato. E pedir remoção um por um toma o dia inteiro.",
+      "destaque": ["um por um", "o dia inteiro"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Fazer na mão",
+        "direita": "cansativo",
+        "itens": [
+          "Achar cada site",
+          "Achar o link de remoção",
+          "Escrever cada pedido"
+        ],
+        "riscar": true,
+        "icone": "😩"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Essa skill grátis faz isso por você. Ela acha os sites, escreve o pedido de cada um e envia pelo Chrome e pelo seu e-mail.",
+      "destaque": ["grátis", "envia"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "O que a skill faz",
+        "direita": "código aberto",
+        "selo": "✓ grátis",
+        "linhas": [
+          ["Acha os sites"],
+          ["Escreve os pedidos"],
+          ["Envia por você"],
+          ["Guarda o andamento"]
+        ],
+        "icone": "🧹"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "E nada sai sem você aprovar. Ela não pede documento nem senha, e o próprio autor avisa que a remoção não é garantida.",
+      "destaque": ["você aprovar", "não é garantida"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Está no README",
+        "direita": "no GitHub",
+        "itens": [
+          "Você aprova antes de enviar",
+          "Não pede documento nem senha",
+          "Sem código pra instalar",
+          "Remoção não é garantida"
+        ],
+        "riscar": false,
+        "icone": "🔒"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo pra instalar.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "instalar a skill",
+          "ligar o Chrome e o e-mail",
+          "pedir a busca"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
