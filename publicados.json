@@ -536,5 +536,12 @@
     "tema": "Unslop Dashboard: skill grátis e de código aberto que faz o Claude redesenhar o painel que a IA fez, arrumando espaço, cor, ícones, letra e gráficos nessa ordem, sem mudar nomes, números e datas",
     "media_id": null,
     "nota": "create_video_post deu timeout (60s), mas o histórico de ações do Windsor mostra succeeded=true às 12:18:19 UTC; media_id não retornado"
+  },
+  {
+    "data": "2027-01-01",
+    "hora": "15:56",
+    "id": "86-claude-tira-seus-dados",
+    "tema": "Data Broker Opt-Out: skill grátis e de código aberto pro Claude Desktop que procura os sites que mostram seus dados pessoais, escreve o pedido de remoção de cada um e envia pelo Chrome e pelo e-mail depois que você aprova",
+    "media_id": "17897725389688445"
   }
 ]
