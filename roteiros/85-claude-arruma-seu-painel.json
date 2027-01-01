@@ -1,0 +1,107 @@
+{
+  "id": "85-claude-arruma-seu-painel",
+  "titulo": "Unslop Dashboard: skill grátis e de código aberto que faz o Claude redesenhar o painel que a IA fez, arrumando espaço, cor, ícones, letra e gráficos nessa ordem, sem mudar nomes, números e datas",
+  "fonte": "https://github.com/yasirnoori/unslop-dashboard",
+  "capa": {
+    "texto": "O Claude agora arruma",
+    "destaque": "seu painel feio"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Claude agora pega aquele painel com cara de IA e deixa ele com cara de design de verdade.",
+      "destaque": ["cara de IA", "design de verdade"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "unslop-dashboard",
+        "linhas": [
+          "> Unslop this dashboard.",
+          "  arrumando o espaço...",
+          "  dados mantidos iguais"
+        ],
+        "hora": "agora",
+        "icone": "📊"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O problema é que o painel que a IA monta funciona, mas fica bagunçado. Cor em tudo, ícone de todo jeito, card apertado.",
+      "destaque": ["bagunçado", "cor em tudo"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Painel com cara de IA",
+        "direita": "comum",
+        "itens": [
+          "Cor em todo canto",
+          "Ícones de estilos diferentes",
+          "Cards apertados"
+        ],
+        "riscar": true,
+        "icone": "😵"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "O Unslop Dashboard é uma skill grátis. Ela arruma uma camada por vez: espaço, cor, ícones, letra e, por último, os gráficos.",
+      "destaque": ["grátis", "uma camada por vez"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "A ordem da skill",
+        "direita": "código aberto",
+        "selo": "✓ grátis",
+        "linhas": [
+          ["Espaço"],
+          ["Cor"],
+          ["Ícones"],
+          ["Letra"],
+          ["Gráficos"]
+        ],
+        "icone": "🎨"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "E antes de mexer, ela lista o seu conteúdo. No fim, confere se nomes, números e datas continuam iguais.",
+      "destaque": ["lista o seu conteúdo", "continuam iguais"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Está no README",
+        "direita": "no GitHub",
+        "itens": [
+          "Aceita código, print ou Figma",
+          "Mantém a cor da sua marca",
+          "Confere os dados no fim",
+          "Fontes e ícones grátis"
+        ],
+        "riscar": false,
+        "icone": "🔍"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo pra instalar.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "instalar a skill",
+          "mandar o print do painel",
+          "pedir o redesenho"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
