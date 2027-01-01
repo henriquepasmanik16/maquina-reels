@@ -528,5 +528,13 @@
     "id": "84-claude-acha-sua-familia",
     "tema": "Genealogia Brasil: kit grátis e de código aberto em que você manda o link no Claude e ele pesquisa a história da sua família no Brasil, lê a foto de certidões antigas, separa o que está provado do que é só memória e prepara as perguntas pro parente mais velho",
     "media_id": "18075668906507888"
+  },
+  {
+    "data": "2027-01-01",
+    "hora": "09:18",
+    "id": "85-claude-arruma-seu-painel",
+    "tema": "Unslop Dashboard: skill grátis e de código aberto que faz o Claude redesenhar o painel que a IA fez, arrumando espaço, cor, ícones, letra e gráficos nessa ordem, sem mudar nomes, números e datas",
+    "media_id": null,
+    "nota": "create_video_post deu timeout (60s), mas o histórico de ações do Windsor mostra succeeded=true às 12:18:19 UTC; media_id não retornado"
   }
 ]
