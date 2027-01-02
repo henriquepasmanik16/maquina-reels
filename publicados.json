@@ -543,5 +543,13 @@
     "id": "86-claude-tira-seus-dados",
     "tema": "Data Broker Opt-Out: skill grátis e de código aberto pro Claude Desktop que procura os sites que mostram seus dados pessoais, escreve o pedido de remoção de cada um e envia pelo Chrome e pelo e-mail depois que você aprova",
     "media_id": "17897725389688445"
+  },
+  {
+    "data": "2027-01-02",
+    "hora": "09:17",
+    "id": "87-claude-edita-seu-reel",
+    "tema": "AI Talking Head Reel Editor: skill grátis em que você manda o vídeo cru falando pra câmera e o Claude Code devolve o reel vertical editado, com legenda no tempo da voz, imagens de apoio, som e música, mostrando prévias antes do vídeo final",
+    "media_id": null,
+    "nota": "create_video_post deu timeout (60s), mas o histórico de ações do Windsor mostra succeeded=true às 12:17:49 UTC; media_id não retornado"
   }
 ]

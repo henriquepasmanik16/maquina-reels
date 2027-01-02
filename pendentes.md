@@ -145,3 +145,5 @@
 - BLOQUEIO CONTINUA (2027-01-01 manhã): leituras do Windsor pausadas (plano Free, 2 contas do Instagram); get_data recusado de novo. Comentários AGENTE não foram lidos nem respondidos.
 - PUBLICADO (2027-01-01 tarde, 15:56, media 17897725389688445): videos/86-claude-tira-seus-dados.mp4 (Data Broker Opt-Out, github.com/ghostayame/data-broker-opt-out-skill) — gerado e publicado na rotina
 - BLOQUEIO CONTINUA (2027-01-01 tarde): leituras do Windsor pausadas (plano Free, 2 contas do Instagram); get_data recusado de novo. Comentários AGENTE não foram lidos nem respondidos e seguidores.csv não foi atualizado. Post 86 publicou normal (media 17897725389688445).
+- PUBLICADO (2027-01-02 manhã, 09:17): videos/87-claude-edita-seu-reel.mp4 (AI Talking Head Reel Editor, github.com/lutfur-rahman-build/ai-talking-head-reel-editor). O create_video_post deu timeout (60s), mas o get_action_history do Windsor registra sucesso às 12:17:49 UTC; o media_id não veio na resposta.
+- BLOQUEIO CONTINUA (2027-01-02 manhã): leituras do Windsor pausadas (plano Free, 2 contas do Instagram); get_data recusado de novo. Comentários AGENTE não foram lidos nem respondidos.
