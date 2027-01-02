@@ -1,0 +1,106 @@
+{
+  "id": "87-claude-edita-seu-reel",
+  "titulo": "AI Talking Head Reel Editor: skill grátis em que você manda o vídeo cru falando pra câmera e o Claude Code devolve o reel vertical editado, com legenda no tempo da voz, imagens de apoio, som e música, mostrando prévias antes do vídeo final",
+  "fonte": "https://github.com/lutfur-rahman-build/ai-talking-head-reel-editor",
+  "capa": {
+    "texto": "O Claude agora edita",
+    "destaque": "o seu reel"
+  },
+  "cenas": [
+    {
+      "bloco": "Gancho",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Você grava falando pra câmera, e o Claude devolve o reel editado.",
+      "destaque": ["reel editado"],
+      "visual": {
+        "tipo": "editor",
+        "titulo": "reel-editor",
+        "linhas": [
+          "> Aqui está meu vídeo.",
+          "  lendo o SKILL.md...",
+          "  montando o reel"
+        ],
+        "hora": "agora",
+        "icone": "🎬"
+      }
+    },
+    {
+      "bloco": "Problema",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Editar na mão é linha do tempo, digitar legenda palavra por palavra e caçar música.",
+      "destaque": ["na mão", "legenda"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Editar na mão",
+        "direita": "cansativo",
+        "itens": [
+          "Cortar na linha do tempo",
+          "Digitar cada legenda",
+          "Achar música e efeito"
+        ],
+        "riscar": true,
+        "icone": "😩"
+      }
+    },
+    {
+      "bloco": "Virada",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Essa skill grátis faz isso pelo Claude Code. Legenda no tempo da sua voz, imagens de apoio, música e efeitos.",
+      "destaque": ["grátis", "tempo da sua voz"],
+      "visual": {
+        "tipo": "tabela",
+        "titulo": "O que a skill faz",
+        "direita": "no GitHub",
+        "selo": "✓ grátis",
+        "linhas": [
+          ["Legenda no tempo da voz"],
+          ["Imagens de apoio"],
+          ["Música e efeitos"],
+          ["Vídeo vertical pronto"]
+        ],
+        "icone": "✂️"
+      }
+    },
+    {
+      "bloco": "Prova",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "E ele mostra prévias antes do vídeo final. Não inventa preço nem telefone, e a legenda sai em inglês ou bengali.",
+      "destaque": ["prévias", "não inventa"],
+      "visual": {
+        "tipo": "checklist",
+        "titulo": "Está no README",
+        "direita": "no GitHub",
+        "itens": [
+          "Prévia antes do final",
+          "Não inventa preço",
+          "Legenda em inglês ou bengali",
+          "Roda no Windows e no Mac"
+        ],
+        "riscar": false,
+        "icone": "✅"
+      }
+    },
+    {
+      "bloco": "CTA",
+      "inicio": 0,
+      "fim": 1,
+      "fala": "Comenta AGENTE que eu te respondo com o passo a passo pra usar.",
+      "destaque": ["AGENTE"],
+      "visual": {
+        "tipo": "comentario",
+        "palavra": "AGENTE",
+        "itens": [
+          "baixar a skill",
+          "abrir no Claude Code",
+          "mandar seu vídeo"
+        ]
+      }
+    }
+  ],
+  "handle": "@henrique.agentes",
+  "cta_palavra": "AGENTE"
+}
